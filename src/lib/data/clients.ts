@@ -1,10 +1,13 @@
 export type Client = {
   name: string;
   logo: string;
+  /** Extra classes to visually balance a logo that reads too large or small. */
+  logoClassName?: string;
 };
 
 export const clients: Client[] = [
-  { name: "KFC", logo: "/images/logos/kfc.png" },
+  // Wide wordmark with no built-in whitespace, so it needs extra padding.
+  { name: "KFC", logo: "/images/logos/kfc.png", logoClassName: "md:px-6 md:py-7" },
   { name: "Pizza Hut", logo: "/images/logos/pizza-hut.png" },
   { name: "Burger King", logo: "/images/logos/burger-king.png" },
   { name: "Häagen-Dazs", logo: "/images/logos/haagen-dazs.png" },

@@ -24,7 +24,7 @@ export function ClientLogoGrid({ tileBg = "bg-paper" }: { tileBg?: string }) {
               alt={client.name}
               fill
               sizes="150px"
-              className="mix-blend-multiply object-contain p-3"
+              className={cn("mix-blend-multiply object-contain p-3", client.logoClassName)}
             />
             <CornerFrame className="absolute inset-3 text-paper/0 transition-colors duration-300 group-hover:text-gold/70" />
           </div>
