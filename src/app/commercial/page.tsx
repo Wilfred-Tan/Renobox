@@ -6,6 +6,8 @@ import {
   ClipboardDocumentCheckIcon,
   RectangleGroupIcon,
   PencilSquareIcon,
+  ArrowUpRightIcon,
+  ChevronDownIcon,
 } from "@heroicons/react/24/outline";
 import Link from "next/link";
 import { Container } from "@/components/ui/Container";
@@ -19,6 +21,7 @@ import { Faq } from "@/components/sections/Faq";
 import { ProcessTimeline } from "@/components/sections/ProcessTimeline";
 import { commercialProcess } from "@/lib/data/process";
 import { projects } from "@/lib/data/projects";
+import { brands, totalBrandLocations, type Brand } from "@/lib/data/brands";
 import { whatsappHref } from "@/lib/data/site";
 
 export const metadata: Metadata = {
@@ -91,15 +94,6 @@ const faqItems = [
 
 const commercialProjects = projects.filter((p) => p.category === "commercial");
 
-// Outlets grouped by brand, straight from the portfolio data, for the
-// multi-outlet section. Only brands with 2+ outlets in the portfolio count.
-const brandOutlets = ["KFC", "Pizza Hut"]
-  .map((brand) => ({
-    brand,
-    outlets: commercialProjects.filter((p) => p.title.startsWith(brand)),
-  }))
-  .filter((b) => b.outlets.length >= 2);
-
 export default function CommercialPage() {
   return (
     <>
@@ -166,31 +160,14 @@ export default function CommercialPage() {
             <SectionHeading
               eyebrow="Multi-Outlet Brands"
               title="Built for brands with more than one outlet."
-              description="Working across multiple outlets for the same brand means we build to the same standards from one site to the next."
+              description={`Over ${Math.floor(totalBrandLocations / 50) * 50} locations across ${brands.length} brands — working across multiple outlets for the same brand means we build to the same standards from one site to the next.`}
               tone="light"
             />
           </RevealOnScroll>
-          <div className="mt-14 grid gap-8 md:grid-cols-2">
-            {brandOutlets.map(({ brand, outlets }, i) => (
-              <RevealOnScroll key={brand} delay={i * 100}>
-                <div className="border border-paper/15 p-6 md:p-8">
-                  <p className="font-heading text-5xl font-semibold text-gold-bright">
-                    {outlets.length}
-                  </p>
-                  <p className="mt-1 font-heading text-xl font-semibold">{brand} outlets</p>
-                  <ul className="mt-6 flex flex-wrap gap-2">
-                    {outlets.map((o) => (
-                      <li key={o.slug}>
-                        <Link
-                          href={`/portfolio/${o.slug}`}
-                          className="inline-flex min-h-11 items-center rounded-full border border-paper/20 px-4 text-sm text-paper/80 transition-colors hover:border-gold-bright hover:text-gold-bright"
-                        >
-                          {o.location}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+          <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {brands.map((brand, i) => (
+              <RevealOnScroll key={brand.name} delay={(i % 3) * 100}>
+                <BrandCard brand={brand} />
               </RevealOnScroll>
             ))}
           </div>
@@ -259,5 +236,61 @@ export default function CommercialPage() {
         </Container>
       </section>
     </>
+  );
+}
+
+// How many locations show before the "Show all" toggle.
+const PREVIEW_COUNT = 6;
+
+function BrandCard({ brand }: { brand: Brand }) {
+  const count = brand.countLabel ?? String(brand.locations.length);
+  const preview = brand.locations.slice(0, PREVIEW_COUNT);
+  const rest = brand.locations.slice(PREVIEW_COUNT);
+  return (
+    <div className="flex h-full flex-col border border-paper/15 p-6 md:p-8">
+      <p className="font-heading text-5xl font-semibold text-gold-bright">{count}</p>
+      <p className="mt-1 font-heading text-xl font-semibold">{brand.name}</p>
+      <p className="text-sm text-paper/50">
+        {brand.countLabel ? "locations — a selection below" : "locations"}
+      </p>
+      <LocationList locations={preview} />
+      {rest.length > 0 && (
+        // Native <details>: works without JS and is keyboard accessible.
+        <details className="group mt-3">
+          <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-1.5 text-sm font-semibold text-gold-bright [&::-webkit-details-marker]:hidden">
+            <span className="group-open:hidden">
+              {brand.countLabel ? `Show ${rest.length} more` : `Show all ${brand.locations.length}`}
+            </span>
+            <span className="hidden group-open:inline">Show fewer</span>
+            <ChevronDownIcon className="h-4 w-4 transition-transform group-open:rotate-180" aria-hidden="true" />
+          </summary>
+          <LocationList locations={rest} />
+        </details>
+      )}
+    </div>
+  );
+}
+
+function LocationList({ locations }: { locations: Brand["locations"] }) {
+  return (
+    <ul className="mt-5 flex flex-wrap gap-2">
+      {locations.map((l) => (
+        <li key={l.name}>
+          {l.slug ? (
+            <Link
+              href={`/portfolio/${l.slug}`}
+              className="inline-flex min-h-9 items-center gap-1 rounded-full border border-gold-bright/60 px-3 text-sm text-gold-bright transition-colors hover:bg-gold-bright hover:text-ink"
+            >
+              {l.name}
+              <ArrowUpRightIcon className="h-3.5 w-3.5" aria-hidden="true" />
+            </Link>
+          ) : (
+            <span className="inline-flex min-h-9 items-center rounded-full border border-paper/15 px-3 text-sm text-paper/70">
+              {l.name}
+            </span>
+          )}
+        </li>
+      ))}
+    </ul>
   );
 }

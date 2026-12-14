@@ -72,7 +72,7 @@ const whyUsItems = [
     icon: SparklesIcon,
     title: "Trusted by Major F&B Brands",
     description:
-      "We've delivered multiple outlets for national F&B chains — projects with exacting brand standards, landlord requirements, and opening dates that don't move.",
+      "Starbucks, KFC, Pizza Hut, Burger King, and more — outlet after outlet, to exacting brand standards, landlord requirements, and opening dates that don't move.",
   },
   {
     icon: UserGroupIcon,
