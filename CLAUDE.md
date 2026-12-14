@@ -51,5 +51,5 @@ The app was moved from a nested `website/` subfolder to the repo root (see git h
 Most of `src/lib/data/site.ts` is now real (brand name, phone, WhatsApp, address, UEN, stats) — it is **not** the original starter-template placeholder anymore. What's still outstanding:
 
 - `site.socials` (Instagram/Facebook/LinkedIn) are still generic placeholder URLs — swap in real profile links when available.
-- `site.certifications` (BCA Registered Contractor, CaseTrust Accredited) are flagged as **unconfirmed** in a code comment — claiming a licence/accreditation the company doesn't actually hold is a compliance risk, so confirm these before treating them as final.
+- `site.certifications`: BCA Registered Contractor is confirmed; CaseTrust was removed because it isn't held. Don't add accreditations, licensing claims, or SFA/URA/fire-safety wording unless the owner confirms them.
 - The `QuoteForm` (`src/components/forms/QuoteForm.tsx`) now sends real enquiries through `src/app/api/enquiry/route.ts` via Resend, to `william@renobox.com.sg` (BCC `wilfredtanwy@gmail.com`). Requires `RESEND_API_KEY` (and, once the `renobox.sg` sending domain is verified in Resend, `RESEND_FROM_ADDRESS`) set in the environment — see `.env.example`. The `ReviewForm` (`src/components/forms/ReviewForm.tsx`) still only simulates success and has the same gap.

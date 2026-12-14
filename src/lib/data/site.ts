@@ -26,12 +26,9 @@ export const site = {
     facebook: "https://facebook.com/",
     linkedin: "https://linkedin.com/",
   },
-  // PLACEHOLDER — confirm which of these certifications actually apply before launch.
-  // Claiming a licence/accreditation the company doesn't hold is a real compliance risk.
-  certifications: [
-    { label: "BCA Registered Contractor" },
-    { label: "CaseTrust Accredited" },
-  ],
+  // BCA registration confirmed by the owner. CaseTrust was removed (not held).
+  // Only list accreditations the company actually holds.
+  certifications: [{ label: "BCA Registered Contractor" }],
   // Only using stats we can actually stand behind. UEN 198500568M implies an
   // incorporation year of 1985 (pending confirmation) — ask for 1-2 more real
   // stats (e.g. repeat-client rate, team size, F&B outlets count) to round this out.

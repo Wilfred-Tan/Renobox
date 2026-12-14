@@ -48,11 +48,6 @@ const certifications = [
     description:
       "Registered with Singapore's Building and Construction Authority (BCA).",
   },
-  {
-    title: "CaseTrust Accredited",
-    description:
-      "Accredited under the CaseTrust scheme for fair trading practices, giving clients added protection and a clear channel for recourse.",
-  },
 ];
 
 export default function AboutPage() {
@@ -141,7 +136,7 @@ export default function AboutPage() {
           <RevealOnScroll>
             <SectionHeading
               eyebrow="Accreditation"
-              title="Registered and accredited in Singapore."
+              title="Registered with the BCA."
             />
           </RevealOnScroll>
           <div className="mt-14 grid gap-8 md:grid-cols-2">
