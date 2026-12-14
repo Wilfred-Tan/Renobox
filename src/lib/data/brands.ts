@@ -1,7 +1,8 @@
 // Multi-outlet brands for the Main Contractor page, transcribed from the
 // company's project lists ("Reno Box - Co Profile", Apr 2026, merged with
 // "Reno Co Profile", May 2026). Duplicates removed and obvious spelling slips
-// fixed. A location with `slug` links to its portfolio page (only those with
+// fixed. Some clients don't allow their name to be used: list those under a
+// generic description instead. A location with `slug` links to its portfolio page (only those with
 // photos); the rest are listed as plain text.
 //
 // Counts are "locations", not strictly "outlets": a few entries are non-retail
@@ -13,7 +14,7 @@ export type Brand = {
   name: string;
   locations: BrandLocation[];
   /**
-   * Set when `locations` is only a selection — e.g. Starbucks, where the full
+   * Set when `locations` is only a selection — e.g. the coffee chain, where the full
    * list runs past 100. The card then shows this as the count ("100+").
    */
   countLabel?: string;
@@ -23,7 +24,8 @@ const names = (list: string[]): BrandLocation[] => list.map((name) => ({ name })
 
 export const brands: Brand[] = [
   {
-    name: "Starbucks",
+    // Unnamed at the client's request: keep the brand name off the site.
+    name: "International coffee chain",
     countLabel: "100+",
     // A selection of well-known sites from the 100+ on the list.
     locations: names([
@@ -204,7 +206,7 @@ export const brands: Brand[] = [
   },
 ];
 
-/** Lower bound on total brand locations (Starbucks counted as 100). */
+/** Lower bound on total brand locations (a "100+" count counts as 100). */
 export const totalBrandLocations = brands.reduce(
   (sum, b) => sum + (b.countLabel ? parseInt(b.countLabel, 10) : b.locations.length),
   0,
