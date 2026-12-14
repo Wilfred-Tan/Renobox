@@ -355,8 +355,8 @@ export default function HomePage() {
               <Button href="/contact" size="lg">
                 Send Us Your Drawings
               </Button>
-              <Button href={site.phoneHref} size="lg" variant="on-dark">
-                Call {site.phoneDisplay}
+              <Button href={site.landlinePhoneHref} size="lg" variant="on-dark">
+                Call {site.landlinePhoneDisplay}
               </Button>
             </div>
           </RevealOnScroll>
