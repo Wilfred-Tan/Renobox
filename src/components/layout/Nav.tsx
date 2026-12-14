@@ -76,11 +76,11 @@ export function Nav() {
 
             <div className="hidden items-center gap-6 lg:flex">
               <a
-                href={site.phoneHref}
+                href={site.landlinePhoneHref}
                 className="flex items-center gap-2 text-sm font-medium text-paper/80 hover:text-gold-bright"
               >
                 <PhoneIcon className="h-4 w-4" aria-hidden="true" />
-                {site.phoneDisplay}
+                {site.landlinePhoneDisplay}
               </a>
               <Button href="/contact" size="md">
                 Contact Us
