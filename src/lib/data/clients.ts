@@ -23,6 +23,6 @@ export const clients: Client[] = [
   { name: "Advanced Dental", logo: "/images/logos/advanced-dental.png" },
   { name: "Fotohub", logo: "/images/logos/fotohub.jpg" },
   { name: "Gifts & Greetings", logo: "/images/logos/gifts-greetings.png" },
-  { name: "Just Acia", logo: "/images/logos/just-acia.jpg" },
+  { name: "Just Acia", logo: "/images/logos/just-acia-logo.jpg" },
   { name: "Maser Miller", logo: "/images/logos/maser-miller.png" },
 ];

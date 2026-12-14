@@ -8,6 +8,7 @@ import {
   PencilSquareIcon,
   ArrowUpRightIcon,
 } from "@heroicons/react/24/outline";
+import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
@@ -165,11 +166,32 @@ export default function CommercialPage() {
           </RevealOnScroll>
           <ul className="mt-14 grid grid-cols-2 border-t border-l border-paper/15 sm:grid-cols-3 lg:grid-cols-4">
             {brands.map((brand) => (
-              <li key={brand.name} className="flex items-baseline justify-between gap-2 border-r border-b border-paper/15 p-4 md:p-6">
-                <span className="min-w-0 font-heading text-sm font-semibold sm:text-base md:text-lg">{brand.name}</span>
-                <span className="shrink-0 font-heading text-base font-semibold text-gold-bright sm:text-lg md:text-xl">
-                  {brand.countLabel ?? brand.locations.length}
-                </span>
+              <li key={brand.name} className="flex flex-col gap-4 border-r border-b border-paper/15 p-4 md:p-6">
+                {brand.logo ? (
+                  // Logos have white backgrounds, so they sit on a light tile.
+                  <div className="relative h-14 w-full max-w-28 rounded-sm bg-white">
+                    <Image
+                      src={brand.logo}
+                      alt={`${brand.name} logo`}
+                      fill
+                      sizes="112px"
+                      className="object-contain p-1.5"
+                    />
+                  </div>
+                ) : (
+                  // Clients that can't be named get a neutral tile so the grid stays even.
+                  <div className="flex h-14 w-full max-w-28 items-center justify-center rounded-sm border border-paper/15">
+                    <BuildingStorefrontIcon className="h-6 w-6 text-paper/40" aria-hidden="true" />
+                  </div>
+                )}
+                <div className="flex items-baseline justify-between gap-2">
+                  <span className="min-w-0 font-heading text-sm font-semibold sm:text-base md:text-lg">
+                    {brand.name}
+                  </span>
+                  <span className="shrink-0 font-heading text-base font-semibold text-gold-bright sm:text-lg md:text-xl">
+                    {brand.countLabel ?? brand.locations.length}
+                  </span>
+                </div>
               </li>
             ))}
           </ul>

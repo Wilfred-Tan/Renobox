@@ -215,7 +215,7 @@ export const brands: Brand[] = [
   },
   {
     name: "Just Acia",
-    logo: "/images/logos/just-acia.jpg",
+    logo: "/images/logos/just-acia-logo.jpg",
     locations: names(["Dhoby Ghaut", "Downtown East"]),
   },
   {
