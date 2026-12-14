@@ -76,9 +76,29 @@ const faqItems = [
       "Yes — that's our core work. We regularly deliver as main contractor against designs from our clients' in-house teams and appointed architects or interior designers. If you need design as well, we offer that too.",
   },
   {
-    question: "Can you handle a multi-outlet roll-out?",
+    question: "Can you handle a multi-outlet roll\u2011out?",
     answer:
       "Yes — we've built outlet after outlet for brands like KFC, Pizza Hut, and Burger King. We can take on a single site or work as part of a wider roll-out, scoped around your schedule.",
+  },
+  {
+    question: "Can you refresh or refurbish an existing outlet?",
+    answer:
+      "Yes — from a partial refresh to a full refit. Where the outlet needs to keep trading, we can phase works after hours or across weekends.",
+  },
+  {
+    question: "Can you build our counters, seating, and fixtures?",
+    answer:
+      "Yes — custom carpentry such as counters, booth seating, and display fixtures is built in our own Singapore factory to your drawings and brand specs.",
+  },
+  {
+    question: "Do you deal with the landlord or mall management?",
+    answer:
+      "Yes — we coordinate with landlords and mall management on fit-out guidelines, site access, and handover requirements, so you're not caught in the middle.",
+  },
+  {
+    question: "Who do we deal with during the project?",
+    answer:
+      "One point of contact for every trade on site. We report to whoever you nominate — your operations team, your appointed designer, or your project manager.",
   },
   {
     question: "Can you work around our operating hours?",
@@ -86,9 +106,9 @@ const faqItems = [
       "Yes, where needed — we can phase works after hours or across weekends. We'll scope this with you up front.",
   },
   {
-    question: "How do you quote and schedule a project?",
+    question: "What do you need from us to quote?",
     answer:
-      "Once we've reviewed your drawings and the site, you get an itemised quote and a timeline built around your opening date. Every project is scoped individually.",
+      "Your drawings or brand guidelines, the unit location and size, and your target opening date. Once we've reviewed them and the site, you get an itemised quote and a timeline built around that date.",
   },
 ];
 
