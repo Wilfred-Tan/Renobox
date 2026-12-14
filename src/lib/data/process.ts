@@ -16,9 +16,9 @@ export const commercialProcess: ProcessStepItem[] = [
       "A competitively priced quote, priced against your drawings, with an agreed timeline and milestones. No design team yet? We can support with design first.",
   },
   {
-    title: "Approvals & Fabrication",
+    title: "Coordination & Fabrication",
     description:
-      "SFA, URA, and fire safety coordination runs alongside the build, while custom carpentry is fabricated in our own Singapore factory.",
+      "Landlord and building-management requirements are coordinated alongside the build, while custom carpentry is fabricated in our own Singapore factory.",
   },
   {
     title: "Build & Site Management",

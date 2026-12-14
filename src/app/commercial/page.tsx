@@ -57,9 +57,9 @@ const services = [
   },
   {
     icon: ClipboardDocumentCheckIcon,
-    title: "Licensing & Compliance Support",
+    title: "Landlord & Building Coordination",
     description:
-      "SFA, URA, and fire safety coordination handled alongside construction, not left for you to chase separately.",
+      "Landlord fit-out guidelines and building-management requirements coordinated alongside construction, not left for you to chase separately.",
   },
   {
     icon: PencilSquareIcon,

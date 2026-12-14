@@ -238,7 +238,7 @@ export default function HomePage() {
                 title="F&B & Retail Fit-Outs"
                 imageLabel="F&B & Retail"
                 images={commercialShowcase}
-                description="Restaurants, cafes, and retail outlets for brand teams and their designers — built to your drawings, around licensing timelines and opening-day deadlines."
+                description="Restaurants, cafes, and retail outlets for brand teams and their designers — built to your drawings and around your opening date."
               />
             </RevealOnScroll>
             <RevealOnScroll delay={160}>

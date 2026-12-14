@@ -23,13 +23,6 @@ export const testimonials: Testimonial[] = [
   },
   {
     quote:
-      "One point of contact from licensing to final handover. For a multi-outlet rollout, that consistency mattered more than price.",
-    name: "Placeholder Client",
-    role: "Operations Director, Restaurant Group",
-    category: "Commercial",
-  },
-  {
-    quote:
       "The 3D visualisation meant there were no surprises on-site. What we approved on screen is exactly what got built.",
     name: "Placeholder Client",
     role: "Homeowner — Bishan",

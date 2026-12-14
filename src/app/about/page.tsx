@@ -46,7 +46,7 @@ const certifications = [
   {
     title: "BCA Registered Contractor",
     description:
-      "Registered with the Building and Construction Authority, meeting the regulatory standards required for licensed contracting work in Singapore.",
+      "Registered with Singapore's Building and Construction Authority (BCA).",
   },
   {
     title: "CaseTrust Accredited",
@@ -141,7 +141,7 @@ export default function AboutPage() {
           <RevealOnScroll>
             <SectionHeading
               eyebrow="Accreditation"
-              title="Licensed and accredited to work across Singapore."
+              title="Registered and accredited in Singapore."
             />
           </RevealOnScroll>
           <div className="mt-14 grid gap-8 md:grid-cols-2">
