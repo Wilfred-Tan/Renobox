@@ -54,7 +54,7 @@ export const trackRecord: TrackRecordCategory[] = [
       { name: "Kebuke" },
       { name: "Corney & Borrow" },
       { name: "Crown Coffee" },
-      { name: "Jun Coffee" },
+      { name: "June Coffee" },
       { name: "Ochre" },
       { name: "Sumo & Salta" },
       { name: "Club Me @ iFly Sentosa" },

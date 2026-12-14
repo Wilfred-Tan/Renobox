@@ -201,6 +201,10 @@ export const brands: Brand[] = [
     locations: names(["ION Orchard", "Tampines Mall"]),
   },
   {
+    name: "Just Acia",
+    locations: names(["Dhoby Ghaut", "Downtown East"]),
+  },
+  {
     name: "Advanced Dental",
     locations: names(["Jurong West", "Sengkang Grand Mall"]),
   },
