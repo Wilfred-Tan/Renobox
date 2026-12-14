@@ -55,11 +55,22 @@ export function Footer() {
                   {site.address.line2}
                 </span>
               </li>
-              <li className="flex items-center gap-3">
-                <PhoneIcon className="h-4 w-4 shrink-0 text-gold-bright" aria-hidden="true" />
-                <a href={site.phoneHref} className="hover:text-gold-bright">
-                  {site.phoneDisplay}
-                </a>
+              <li className="flex items-start gap-3">
+                <PhoneIcon className="mt-0.5 h-4 w-4 shrink-0 text-gold-bright" aria-hidden="true" />
+                <span className="flex flex-col gap-1">
+                  <span>
+                    <span className="text-paper/40">Mobile </span>
+                    <a href={site.phoneHref} className="hover:text-gold-bright">
+                      {site.phoneDisplay}
+                    </a>
+                  </span>
+                  <span>
+                    <span className="text-paper/40">Office </span>
+                    <a href={site.landlinePhoneHref} className="hover:text-gold-bright">
+                      {site.landlinePhoneDisplay}
+                    </a>
+                  </span>
+                </span>
               </li>
               <li className="flex items-center gap-3">
                 <EnvelopeIcon className="h-4 w-4 shrink-0 text-gold-bright" aria-hidden="true" />
