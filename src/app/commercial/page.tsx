@@ -76,19 +76,19 @@ const faqItems = [
       "Yes — that's our core work. We regularly deliver as main contractor against designs from our clients' in-house teams and appointed architects or interior designers. If you need design as well, we offer that too.",
   },
   {
+    question: "Can you handle a multi-outlet roll-out?",
+    answer:
+      "Yes — we've built outlet after outlet for brands like KFC, Pizza Hut, and Burger King. We can take on a single site or work as part of a wider roll-out, scoped around your schedule.",
+  },
+  {
     question: "Can you work around our operating hours?",
     answer:
-      "Yes — for office and retail renovations we regularly phase works across weekends or after-hours to keep you operational. We'll scope this at the consultation stage.",
+      "Yes, where needed — we can phase works after hours or across weekends. We'll scope this with you up front.",
   },
   {
-    question: "Do you handle F&B licensing and compliance?",
+    question: "How do you quote and schedule a project?",
     answer:
-      "We coordinate SFA kitchen requirements, URA change-of-use where applicable, and fire safety certification as part of the build, so it isn't a separate workstream for you to manage.",
-  },
-  {
-    question: "What happens if there's a delay?",
-    answer:
-      "Our competitively priced quote includes an agreed timeline with milestones. If a delay originates on our side, we absorb the cost of catching back up — we don't pass site inefficiency on to you.",
+      "Once we've reviewed your drawings and the site, you get an itemised quote and a timeline built around your opening date. Every project is scoped individually.",
   },
 ];
 

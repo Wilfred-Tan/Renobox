@@ -67,7 +67,7 @@ const faqItems = [
   {
     question: "How long does a typical renovation take?",
     answer:
-      "A 4-room HDB resale typically runs 8–10 weeks; condos and landed homes vary with scope. You'll get a specific timeline as part of your quote, not a rough estimate.",
+      "It depends on the property and scope. You'll get a specific timeline with your quote once we've seen the space.",
   },
   {
     question: "Do you help with HDB permit applications?",

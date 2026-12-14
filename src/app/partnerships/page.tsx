@@ -47,14 +47,19 @@ const faqItems = [
       "Either way — we can liaise directly with your client under your direction, or work solely through your team. We'll follow whatever reporting structure you set.",
   },
   {
-    question: "I'm an interior designer with a client — can you help execute my designs?",
+    question: "Will you build to our drawings as they are?",
     answer:
-      "Yes — with our extensive main-contractor experience, we can advise on technical feasibility and work hand-in-hand with your team from concept to completion, backed by our in-house furniture fabrication capabilities.",
+      "Yes — building to the designer's drawings is our core work. If something on site affects buildability or cost, we raise it with you first rather than changing it ourselves.",
   },
   {
     question: "Can you take on just the furniture fabrication for a project?",
     answer:
       "Yes — we can act as a sub-contractor purely for furniture fabrication, building to your drawings and specs while you retain the main contract.",
+  },
+  {
+    question: "Who coordinates the trades and building requirements?",
+    answer:
+      "We do. As main contractor we coordinate every trade on site, along with landlord and building-management requirements, so your team can stay focused on design.",
   },
 ];
 
