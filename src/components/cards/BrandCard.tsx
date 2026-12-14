@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRightIcon, ChevronDownIcon } from "@heroicons/react/24/outline";
 import type { Brand, BrandLocation } from "@/lib/data/brands";
@@ -9,7 +10,21 @@ export function BrandCard({ brand }: { brand: Brand }) {
   const count = brand.countLabel ?? String(brand.locations.length);
   return (
     <div className="flex h-full flex-col border border-paper/15 p-6 md:p-8">
-      <p className="font-heading text-5xl font-semibold text-gold-bright">{count}</p>
+      <div className="flex items-start justify-between gap-4">
+        <p className="font-heading text-5xl font-semibold text-gold-bright">{count}</p>
+        {brand.logo && (
+          // Logos have white backgrounds, so they sit on a light tile.
+          <div className="relative h-14 w-24 shrink-0 rounded-sm bg-white">
+            <Image
+              src={brand.logo}
+              alt={`${brand.name} logo`}
+              fill
+              sizes="96px"
+              className="object-contain p-1.5"
+            />
+          </div>
+        )}
+      </div>
       <p className="mt-1 font-heading text-xl font-semibold">{brand.name}</p>
       <p className="text-sm text-paper/50">
         {brand.countLabel ? "locations — a selection below" : "locations"}

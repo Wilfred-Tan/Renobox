@@ -18,10 +18,11 @@ export const clients: Client[] = [
   { name: "Gelare", logo: "/images/logos/gelare.png" },
   { name: "Orange Julius", logo: "/images/logos/orange-julius.png" },
   { name: "Black Angus Steakhouse", logo: "/images/logos/black-angus-steakhouse.jpg" },
-  { name: "Ginersnaps", logo: "/images/logos/ginersnaps.png" },
+  { name: "Gingersnaps", logo: "/images/logos/gingersnaps.png" },
   { name: "Far East Organization", logo: "/images/logos/far-east-organization.png" },
   { name: "Advanced Dental", logo: "/images/logos/advanced-dental.png" },
   { name: "Fotohub", logo: "/images/logos/fotohub.jpg" },
   { name: "Gifts & Greetings", logo: "/images/logos/gifts-greetings.png" },
+  { name: "Just Acia", logo: "/images/logos/just-acia.jpg" },
   { name: "Maser Miller", logo: "/images/logos/maser-miller.png" },
 ];

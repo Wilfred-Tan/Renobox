@@ -18,6 +18,8 @@ export type Brand = {
    * list runs past 100. The card then shows this as the count ("100+").
    */
   countLabel?: string;
+  /** Logo in /public (white background). Leave unset for clients that can't be named. */
+  logo?: string;
 };
 
 const names = (list: string[]): BrandLocation[] => list.map((name) => ({ name }));
@@ -53,6 +55,7 @@ export const brands: Brand[] = [
   },
   {
     name: "Burger King",
+    logo: "/images/logos/burger-king.png",
     locations: names([
       "Raffles City",
       "Midpoint",
@@ -82,6 +85,7 @@ export const brands: Brand[] = [
   },
   {
     name: "Orange Julius",
+    logo: "/images/logos/orange-julius.png",
     locations: names([
       "Shaw Tower",
       "International Plaza",
@@ -107,6 +111,7 @@ export const brands: Brand[] = [
   },
   {
     name: "KFC",
+    logo: "/images/logos/kfc.png",
     locations: [
       { name: "Ang Mo Kio", slug: "kfc-amk" },
       { name: "Anchor Point" },
@@ -131,6 +136,7 @@ export const brands: Brand[] = [
   },
   {
     name: "Gifts Greetings",
+    logo: "/images/logos/gifts-greetings.png",
     locations: names([
       "Great World City",
       "JEM",
@@ -145,6 +151,7 @@ export const brands: Brand[] = [
   },
   {
     name: "Gingersnaps",
+    logo: "/images/logos/gingersnaps.png",
     locations: names([
       "IMM",
       "NEX",
@@ -157,6 +164,7 @@ export const brands: Brand[] = [
   },
   {
     name: "Pizza Hut",
+    logo: "/images/logos/pizza-hut.png",
     locations: [
       { name: "East Point" },
       { name: "Kreta Ayer Road" },
@@ -168,6 +176,7 @@ export const brands: Brand[] = [
   },
   {
     name: "Gelare",
+    logo: "/images/logos/gelare.png",
     locations: names([
       "Holland Village",
       "Changi Airport T1",
@@ -179,6 +188,7 @@ export const brands: Brand[] = [
   },
   {
     name: "Foto Hub",
+    logo: "/images/logos/fotohub.jpg",
     locations: names([
       "Jurong Point",
       "Paya Lebar Quarter",
@@ -190,22 +200,27 @@ export const brands: Brand[] = [
   },
   {
     name: "Killiney",
+    logo: "/images/logos/killiney.png",
     locations: names(["Sim Lim Square", "Golden Shoe Carpark", "Lorong Telok", "Square 2", "Millenia Walk"]),
   },
   {
     name: "Tully's Coffee",
+    logo: "/images/logos/tullys-coffee.png",
     locations: names(["Far East Square", "Orchard Central", "West Coast Plaza"]),
   },
   {
     name: "Häagen-Dazs",
+    logo: "/images/logos/haagen-dazs.png",
     locations: names(["ION Orchard", "Tampines Mall"]),
   },
   {
     name: "Just Acia",
+    logo: "/images/logos/just-acia.jpg",
     locations: names(["Dhoby Ghaut", "Downtown East"]),
   },
   {
     name: "Advanced Dental",
+    logo: "/images/logos/advanced-dental.png",
     locations: names(["Jurong West", "Sengkang Grand Mall"]),
   },
 ];
