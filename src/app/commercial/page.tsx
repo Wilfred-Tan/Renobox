@@ -7,7 +7,6 @@ import {
   RectangleGroupIcon,
   PencilSquareIcon,
   ArrowUpRightIcon,
-  ChevronDownIcon,
 } from "@heroicons/react/24/outline";
 import Link from "next/link";
 import { Container } from "@/components/ui/Container";
@@ -21,7 +20,7 @@ import { Faq } from "@/components/sections/Faq";
 import { ProcessTimeline } from "@/components/sections/ProcessTimeline";
 import { commercialProcess } from "@/lib/data/process";
 import { projects } from "@/lib/data/projects";
-import { brands, totalBrandLocations, type Brand } from "@/lib/data/brands";
+import { brands, totalBrandLocations } from "@/lib/data/brands";
 import { whatsappHref } from "@/lib/data/site";
 
 export const metadata: Metadata = {
@@ -164,13 +163,25 @@ export default function CommercialPage() {
               tone="light"
             />
           </RevealOnScroll>
-          <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {brands.map((brand, i) => (
-              <RevealOnScroll key={brand.name} delay={(i % 3) * 100}>
-                <BrandCard brand={brand} />
-              </RevealOnScroll>
+          <ul className="mt-14 grid grid-cols-2 border-t border-l border-paper/15 sm:grid-cols-3 lg:grid-cols-4">
+            {brands.map((brand) => (
+              <li key={brand.name} className="flex items-baseline justify-between gap-2 border-r border-b border-paper/15 p-4 md:p-6">
+                <span className="min-w-0 font-heading text-sm font-semibold sm:text-base md:text-lg">{brand.name}</span>
+                <span className="shrink-0 font-heading text-base font-semibold text-gold-bright sm:text-lg md:text-xl">
+                  {brand.countLabel ?? brand.locations.length}
+                </span>
+              </li>
             ))}
-          </div>
+          </ul>
+          <RevealOnScroll className="mt-10">
+            <Link
+              href="/portfolio#track-record"
+              className="inline-flex min-h-11 items-center gap-2 font-semibold text-gold-bright transition-colors hover:text-paper"
+            >
+              See our full track record
+              <ArrowUpRightIcon className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          </RevealOnScroll>
         </Container>
       </section>
 
@@ -187,7 +198,7 @@ export default function CommercialPage() {
             </RevealOnScroll>
             <RevealOnScroll delay={100}>
               <Button href="/portfolio" variant="secondary">
-                View Full Portfolio
+                View All Our Work
               </Button>
             </RevealOnScroll>
           </div>
@@ -236,61 +247,5 @@ export default function CommercialPage() {
         </Container>
       </section>
     </>
-  );
-}
-
-// How many locations show before the "Show all" toggle.
-const PREVIEW_COUNT = 6;
-
-function BrandCard({ brand }: { brand: Brand }) {
-  const count = brand.countLabel ?? String(brand.locations.length);
-  const preview = brand.locations.slice(0, PREVIEW_COUNT);
-  const rest = brand.locations.slice(PREVIEW_COUNT);
-  return (
-    <div className="flex h-full flex-col border border-paper/15 p-6 md:p-8">
-      <p className="font-heading text-5xl font-semibold text-gold-bright">{count}</p>
-      <p className="mt-1 font-heading text-xl font-semibold">{brand.name}</p>
-      <p className="text-sm text-paper/50">
-        {brand.countLabel ? "locations — a selection below" : "locations"}
-      </p>
-      <LocationList locations={preview} />
-      {rest.length > 0 && (
-        // Native <details>: works without JS and is keyboard accessible.
-        <details className="group mt-3">
-          <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-1.5 text-sm font-semibold text-gold-bright [&::-webkit-details-marker]:hidden">
-            <span className="group-open:hidden">
-              {brand.countLabel ? `Show ${rest.length} more` : `Show all ${brand.locations.length}`}
-            </span>
-            <span className="hidden group-open:inline">Show fewer</span>
-            <ChevronDownIcon className="h-4 w-4 transition-transform group-open:rotate-180" aria-hidden="true" />
-          </summary>
-          <LocationList locations={rest} />
-        </details>
-      )}
-    </div>
-  );
-}
-
-function LocationList({ locations }: { locations: Brand["locations"] }) {
-  return (
-    <ul className="mt-5 flex flex-wrap gap-2">
-      {locations.map((l) => (
-        <li key={l.name}>
-          {l.slug ? (
-            <Link
-              href={`/portfolio/${l.slug}`}
-              className="inline-flex min-h-9 items-center gap-1 rounded-full border border-gold-bright/60 px-3 text-sm text-gold-bright transition-colors hover:bg-gold-bright hover:text-ink"
-            >
-              {l.name}
-              <ArrowUpRightIcon className="h-3.5 w-3.5" aria-hidden="true" />
-            </Link>
-          ) : (
-            <span className="inline-flex min-h-9 items-center rounded-full border border-paper/15 px-3 text-sm text-paper/70">
-              {l.name}
-            </span>
-          )}
-        </li>
-      ))}
-    </ul>
   );
 }

@@ -18,7 +18,7 @@ export default function NotFound() {
             Back to Home
           </Button>
           <Button href="/portfolio" size="lg" variant="secondary">
-            View Portfolio
+            View Our Work
           </Button>
         </div>
       </Container>

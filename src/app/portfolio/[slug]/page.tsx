@@ -63,7 +63,7 @@ export default async function ProjectDetailPage({
             href="/portfolio"
             className="mb-6 inline-flex animate-fade-up items-center gap-2 text-sm font-medium text-paper/60 hover:text-gold-bright"
           >
-            ← Back to Portfolio
+            ← Back to Our Work
           </Link>
           <div className="flex animate-fade-up flex-wrap items-center gap-3 [animation-delay:80ms]">
             <Badge tone="dark">{project.category === "commercial" ? "Commercial" : "Residential"}</Badge>

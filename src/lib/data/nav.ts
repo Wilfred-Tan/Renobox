@@ -1,7 +1,7 @@
 export const mainNav = [
   { label: "Home", href: "/" },
   { label: "Main Contractor", href: "/commercial" },
-  { label: "Portfolio", href: "/portfolio" },
+  { label: "Our Work", href: "/portfolio" },
   { label: "Partnerships", href: "/partnerships" },
   { label: "About Us", href: "/about" },
 ] as const;

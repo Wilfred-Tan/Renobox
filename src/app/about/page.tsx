@@ -173,7 +173,7 @@ export default function AboutPage() {
                 Get in Touch
               </Button>
               <Button href="/portfolio" size="lg" variant="on-dark">
-                View Portfolio
+                View Our Work
               </Button>
             </div>
           </RevealOnScroll>

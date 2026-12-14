@@ -297,7 +297,7 @@ export default function HomePage() {
             </RevealOnScroll>
             <RevealOnScroll delay={100}>
               <Button href="/portfolio" variant="secondary">
-                View Full Portfolio
+                View All Our Work
               </Button>
             </RevealOnScroll>
           </div>
