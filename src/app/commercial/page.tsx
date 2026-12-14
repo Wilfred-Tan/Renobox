@@ -14,6 +14,8 @@ import { FeatureItem } from "@/components/cards/FeatureItem";
 import { ProjectCard } from "@/components/cards/ProjectCard";
 import { PageHero } from "@/components/sections/PageHero";
 import { Faq } from "@/components/sections/Faq";
+import { ProcessTimeline } from "@/components/sections/ProcessTimeline";
+import { commercialProcess } from "@/lib/data/process";
 import { projects } from "@/lib/data/projects";
 import { whatsappHref } from "@/lib/data/site";
 
@@ -120,6 +122,22 @@ export default function CommercialPage() {
                 />
               </RevealOnScroll>
             ))}
+          </div>
+        </Container>
+      </section>
+
+      {/* How it works */}
+      <section className="border-t border-ink/10 py-24 md:py-32">
+        <Container size="wide">
+          <div className="grid gap-14 lg:grid-cols-[1fr_1.4fr] lg:gap-20">
+            <RevealOnScroll className="lg:sticky lg:top-32 lg:self-start">
+              <SectionHeading
+                eyebrow="How It Works"
+                title="From first walkthrough to opening day."
+                description="A clear sequence with one team accountable at every stage, so nothing falls between trades."
+              />
+            </RevealOnScroll>
+            <ProcessTimeline steps={commercialProcess} />
           </div>
         </Container>
       </section>

@@ -13,10 +13,11 @@ import { Button } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { StatCounter } from "@/components/ui/StatCounter";
 import { RevealOnScroll } from "@/components/ui/RevealOnScroll";
+import { ScrollParallax } from "@/components/ui/ScrollParallax";
 import { ServiceCard } from "@/components/cards/ServiceCard";
 import { ProjectCard } from "@/components/cards/ProjectCard";
 import { FeatureItem } from "@/components/cards/FeatureItem";
-import { ClientLogoGrid } from "@/components/sections/ClientLogoGrid";
+import { ClientLogoMarquee } from "@/components/sections/ClientLogoMarquee";
 import { site } from "@/lib/data/site";
 import { projects } from "@/lib/data/projects";
 
@@ -33,15 +34,6 @@ const featuredSlugs = [
 const featuredProjects = featuredSlugs
   .map((slug) => projects.find((p) => p.slug === slug))
   .filter((p): p is (typeof projects)[number] => Boolean(p));
-
-// On mobile (single-column) the grid shows only this hand-picked subset of 4;
-// the rest appear once the grid widens to 2+ columns at the sm breakpoint.
-const mobileOnlySlugs = [
-  "september-coffee",
-  "office-mbfc",
-  "residential-potong-pasir",
-  "residential-bidadari",
-];
 
 // Hand-picked across all projects in each category — not a generic slice —
 // for the "What We Do" slideshow cards. Update if a stronger shot turns up.
@@ -110,16 +102,23 @@ export default function HomePage() {
     <>
       {/* Hero */}
       <section className="relative flex min-h-[92dvh] items-end overflow-hidden bg-ink">
-        <Image
-          src="/images/portfolio/september-coffee/11.jpg"
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-          className="absolute inset-0 object-cover"
-        />
+        {/* Background drifts down slower than the page (parallax) while slowly
+            zooming in (ken-burns) — two transforms, so two wrappers. */}
+        <ScrollParallax speed={0.35} className="absolute inset-0">
+          <div className="absolute inset-0 animate-ken-burns">
+            <Image
+              src="/images/portfolio/september-coffee/11.jpg"
+              alt=""
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover"
+            />
+          </div>
+        </ScrollParallax>
         <div className="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/70 to-ink/40" />
-        <Container size="wide" className="relative z-10 pt-40 pb-20 md:pt-48 md:pb-28">
+        <ScrollParallax speed={-0.12} fade className="relative z-10 w-full">
+        <Container size="wide" className="pt-40 pb-20 md:pt-48 md:pb-28">
           <p className="mb-6 flex animate-fade-up items-center gap-3 text-xs font-semibold tracking-[0.25em] text-gold-bright uppercase drop-shadow-[0_1px_6px_rgba(0,0,0,0.65)]">
             <span className="h-px w-8 bg-gold-bright" />
             Renovation &amp; Fit-Out &middot; Singapore
@@ -151,6 +150,7 @@ export default function HomePage() {
             ))}
           </div>
         </Container>
+        </ScrollParallax>
       </section>
 
       {/* Stat bar */}
@@ -266,7 +266,7 @@ export default function HomePage() {
             />
           </RevealOnScroll>
           <RevealOnScroll delay={100} className="mt-12">
-            <ClientLogoGrid />
+            <ClientLogoMarquee />
           </RevealOnScroll>
         </Container>
       </section>
@@ -289,22 +289,23 @@ export default function HomePage() {
               </Button>
             </RevealOnScroll>
           </div>
-          <div className="mt-14 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
-            {featuredProjects.map((project, i) => {
-              // Mobile shows a tighter, hand-picked set of 4; these two only
-              // appear once the grid widens to 2+ columns.
-              const desktopOnly = mobileOnlySlugs.every((slug) => slug !== project.slug);
-              return (
-                <RevealOnScroll
-                  key={project.slug}
-                  delay={(i % 3) * 100}
-                  className={desktopOnly ? "hidden sm:block" : undefined}
-                >
-                  <ProjectCard project={project} />
-                </RevealOnScroll>
-              );
-            })}
+          {/* Phones: a horizontal swipe row that snaps card-by-card and bleeds
+              to the screen edges. sm: and up: the usual grid. */}
+          <div className="-mx-6 mt-14 flex snap-x snap-mandatory scroll-px-6 gap-4 overflow-x-auto px-6 pb-2 no-scrollbar sm:mx-0 sm:grid sm:snap-none sm:grid-cols-2 sm:gap-x-8 sm:gap-y-12 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3">
+            {featuredProjects.map((project, i) => (
+              <RevealOnScroll
+                key={project.slug}
+                delay={(i % 3) * 100}
+                className="w-[80%] shrink-0 snap-start sm:w-auto"
+              >
+                <ProjectCard project={project} />
+              </RevealOnScroll>
+            ))}
           </div>
+          <p className="mt-4 flex items-center gap-2 text-xs font-medium tracking-wide text-muted uppercase sm:hidden">
+            Swipe for more
+            <span aria-hidden="true">&rarr;</span>
+          </p>
         </Container>
       </section>
 
