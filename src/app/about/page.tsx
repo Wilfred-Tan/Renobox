@@ -61,7 +61,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About Us"
         title="Renovation is our trade. Delivery is our promise."
-        description="We're a Singapore-based renovation contractor, built for homeowners, commercial brands, and the interior design firms who partner with us to execute their projects — with design support available if you need it."
+        description="We're a Singapore-based main contractor for commercial brands, corporate offices, and the interior design firms who partner with us to execute their projects — with design support and residential renovation also available."
         imageSrc="/images/portfolio/september-coffee/2.jpg"
       />
 

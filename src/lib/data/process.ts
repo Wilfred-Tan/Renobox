@@ -6,14 +6,14 @@ import type { ProcessStepItem } from "@/components/sections/ProcessTimeline";
 // confirmed.
 export const commercialProcess: ProcessStepItem[] = [
   {
-    title: "Consultation & Site Visit",
+    title: "Drawings & Site Review",
     description:
-      "We walk the unit with you and go through your brief, brand guidelines, and opening date — so the plan starts from the deadline, not the other way round.",
+      "Share your design drawings, brand guidelines, and opening date. We walk the unit and review the scope with your team or appointed designer — so the plan starts from the deadline, not the other way round.",
   },
   {
-    title: "Design & Quotation",
+    title: "Quotation & Timeline",
     description:
-      "Working from our in-house design or your own architect's drawings, we prepare a competitively priced quote with an agreed timeline and milestones.",
+      "A competitively priced quote, priced against your drawings, with an agreed timeline and milestones. No design team yet? We can support with design first.",
   },
   {
     title: "Approvals & Fabrication",
@@ -27,7 +27,8 @@ export const commercialProcess: ProcessStepItem[] = [
   },
   {
     title: "Handover",
-    description: "A final walkthrough together, then the keys — ready for opening day.",
+    description:
+      "A final walkthrough with your team against the drawings, then the keys — ready for opening day.",
   },
 ];
 

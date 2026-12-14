@@ -33,8 +33,18 @@ const FIELD_LABELS: Record<(typeof REQUIRED_FIELDS)[number], string> = {
   message: "Message",
 };
 
+// Optional commercial-only fields (see QuoteForm). Included in the email when
+// filled; capped in length so a pasted essay can't bloat the message.
+const OPTIONAL_FIELDS = [
+  ["companyName", "Company / Brand"],
+  ["outlets", "Number of Outlets"],
+  ["drawingsStatus", "Drawings Ready?"],
+  ["openingDate", "Target Opening Date"],
+] as const;
+const OPTIONAL_MAX_LENGTH = 200;
+
 const PROJECT_TYPE_LABELS: Record<string, string> = {
-  commercial: "Commercial / F&B Fit-Out",
+  commercial: "Commercial Fit-Out (F&B, Retail or Office)",
   residential: "Residential Renovation",
   "id-partnership": "Interior Design Firm Partnership",
   furniture: "Bespoke Furniture",
@@ -107,6 +117,13 @@ export async function POST(request: Request) {
     })),
   );
 
+  const optionalRows = OPTIONAL_FIELDS.flatMap(([field, label]) => {
+    const value = formData.get(field);
+    if (typeof value !== "string" || value.trim() === "") return [];
+    const trimmed = value.trim().slice(0, OPTIONAL_MAX_LENGTH);
+    return [`<p><strong>${label}:</strong> ${escapeHtml(trimmed)}</p>`];
+  }).join("\n");
+
   const safeName = values.name.replace(/[\r\n]+/g, " ");
 
   const html = `
@@ -115,6 +132,7 @@ export async function POST(request: Request) {
     <p><strong>${FIELD_LABELS.phone}:</strong> ${escapeHtml(values.phone)}</p>
     <p><strong>${FIELD_LABELS.email}:</strong> ${escapeHtml(values.email)}</p>
     <p><strong>${FIELD_LABELS.projectType}:</strong> ${escapeHtml(projectTypeLabel)}</p>
+    ${optionalRows}
     <p><strong>${FIELD_LABELS.budget}:</strong> ${escapeHtml(values.budget)}</p>
     <p><strong>${FIELD_LABELS.timeline}:</strong> ${escapeHtml(values.timeline)}</p>
     <p><strong>${FIELD_LABELS.message}:</strong></p>

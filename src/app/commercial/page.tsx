@@ -5,7 +5,9 @@ import {
   BuildingOffice2Icon,
   ClipboardDocumentCheckIcon,
   RectangleGroupIcon,
+  PencilSquareIcon,
 } from "@heroicons/react/24/outline";
+import Link from "next/link";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -20,17 +22,23 @@ import { projects } from "@/lib/data/projects";
 import { whatsappHref } from "@/lib/data/site";
 
 export const metadata: Metadata = {
-  title: "Commercial & F&B Fit-Outs",
+  title: "Main Contractor for Commercial Fit-Outs",
   description:
-    "Restaurant, cafe, retail, and office fit-outs in Singapore, built around your opening date.",
+    "Main contractor for F&B chains, retailers, and corporate offices in Singapore — executing your own design team's drawings, built around your opening date.",
 };
 
 const services = [
   {
-    icon: BuildingStorefrontIcon,
-    title: "Restaurant & Cafe Fit-Outs",
+    icon: RectangleGroupIcon,
+    title: "Built to Your Drawings",
     description:
-      "Full-service restaurants and specialty cafes, with kitchen layouts engineered alongside your head chef for service efficiency.",
+      "We take your design team's or appointed ID's drawings and brand standards and build them faithfully — one contract and one point of contact across every trade on site.",
+  },
+  {
+    icon: BuildingStorefrontIcon,
+    title: "F&B & Restaurant Fit-Outs",
+    description:
+      "Quick-service outlets, full-service restaurants, and specialty cafes, with kitchens and back-of-house built to your operational requirements.",
   },
   {
     icon: ShoppingBagIcon,
@@ -40,9 +48,9 @@ const services = [
   },
   {
     icon: BuildingOffice2Icon,
-    title: "Office Renovation",
+    title: "Corporate Office Fit-Outs",
     description:
-      "Phased fit-outs and refreshes planned around your working hours, so your team stays operational throughout.",
+      "Full-floor and phased fit-outs planned around your working hours, so your team stays operational throughout.",
   },
   {
     icon: ClipboardDocumentCheckIcon,
@@ -51,14 +59,19 @@ const services = [
       "SFA, URA, and fire safety coordination handled alongside construction, not left for you to chase separately.",
   },
   {
-    icon: RectangleGroupIcon,
-    title: "Turnkey Project Management",
+    icon: PencilSquareIcon,
+    title: "Design Support, If You Need It",
     description:
-      "One contract and one point of contact from design through to handover, across every trade on site.",
+      "No design team on this one? We can prepare the design and drawings too, then build them under the same contract.",
   },
 ];
 
 const faqItems = [
+  {
+    question: "We already have our own design. Can you just build it?",
+    answer:
+      "Yes — that's our core work. We regularly deliver as main contractor against designs from our clients' in-house teams and appointed architects or interior designers. If you need design as well, we offer that too.",
+  },
   {
     question: "Can you work around our operating hours?",
     answer:
@@ -74,27 +87,31 @@ const faqItems = [
     answer:
       "Our competitively priced quote includes an agreed timeline with milestones. If a delay originates on our side, we absorb the cost of catching back up — we don't pass site inefficiency on to you.",
   },
-  {
-    question: "Can you work with our own architect or ID?",
-    answer:
-      "Yes. We regularly deliver as main contractor against third-party designs, as well as offering our own in-house design and build service.",
-  },
 ];
 
 const commercialProjects = projects.filter((p) => p.category === "commercial");
+
+// Outlets grouped by brand, straight from the portfolio data, for the
+// multi-outlet section. Only brands with 2+ outlets in the portfolio count.
+const brandOutlets = ["KFC", "Pizza Hut"]
+  .map((brand) => ({
+    brand,
+    outlets: commercialProjects.filter((p) => p.title.startsWith(brand)),
+  }))
+  .filter((b) => b.outlets.length >= 2);
 
 export default function CommercialPage() {
   return (
     <>
       <PageHero
-        eyebrow="Commercial & F&B"
-        title="Fit-outs built around your opening date."
-        description="Every day a unit sits unopened is lost revenue. We design and build restaurants, cafes, retail, and offices against fixed timelines, without cutting corners on finish."
+        eyebrow="Main Contractor"
+        title="Your brand's design, executed to the detail."
+        description="We're the main contractor for F&B chains, retailers, and corporate offices — building to your own design team's or appointed designer's drawings, around your opening date. Need design too? We can support that."
         imageSrc="/images/portfolio/kfc-downtown-east/1.jpg"
       >
         <div className="flex flex-col gap-4 sm:flex-row">
           <Button href="/contact" size="lg">
-            Get a Quote
+            Send Us Your Drawings
           </Button>
           <Button href="#portfolio" size="lg" variant="on-dark">
             View Commercial Projects
@@ -108,8 +125,8 @@ export default function CommercialPage() {
           <RevealOnScroll>
             <SectionHeading
               eyebrow="Services"
-              title="What we deliver for commercial clients."
-              description="From a single cafe unit to a multi-outlet rollout, the same design-and-build team stays with the project end to end."
+              title="What we deliver for brands and corporates."
+              description="From a single outlet to a multi-outlet rollout, the same team stays with the project from your drawings to handover."
             />
           </RevealOnScroll>
           <div className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
@@ -133,11 +150,49 @@ export default function CommercialPage() {
             <RevealOnScroll className="lg:sticky lg:top-32 lg:self-start">
               <SectionHeading
                 eyebrow="How It Works"
-                title="From first walkthrough to opening day."
+                title="From your drawings to opening day."
                 description="A clear sequence with one team accountable at every stage, so nothing falls between trades."
               />
             </RevealOnScroll>
             <ProcessTimeline steps={commercialProcess} />
+          </div>
+        </Container>
+      </section>
+
+      {/* Multi-outlet brands */}
+      <section className="bg-ink py-24 text-paper md:py-32">
+        <Container size="wide">
+          <RevealOnScroll>
+            <SectionHeading
+              eyebrow="Multi-Outlet Brands"
+              title="Built for brands with more than one outlet."
+              description="Working across multiple outlets for the same brand means we build to the same standards from one site to the next."
+              tone="light"
+            />
+          </RevealOnScroll>
+          <div className="mt-14 grid gap-8 md:grid-cols-2">
+            {brandOutlets.map(({ brand, outlets }, i) => (
+              <RevealOnScroll key={brand} delay={i * 100}>
+                <div className="border border-paper/15 p-6 md:p-8">
+                  <p className="font-heading text-5xl font-semibold text-gold-bright">
+                    {outlets.length}
+                  </p>
+                  <p className="mt-1 font-heading text-xl font-semibold">{brand} outlets</p>
+                  <ul className="mt-6 flex flex-wrap gap-2">
+                    {outlets.map((o) => (
+                      <li key={o.slug}>
+                        <Link
+                          href={`/portfolio/${o.slug}`}
+                          className="inline-flex min-h-11 items-center rounded-full border border-paper/20 px-4 text-sm text-paper/80 transition-colors hover:border-gold-bright hover:text-gold-bright"
+                        >
+                          {o.location}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </RevealOnScroll>
+            ))}
           </div>
         </Container>
       </section>
@@ -186,11 +241,11 @@ export default function CommercialPage() {
         <Container size="default">
           <RevealOnScroll>
             <h2 className="font-heading text-4xl font-semibold text-balance text-paper md:text-5xl">
-              Have a site and a deadline?
+              Have drawings and a deadline?
             </h2>
             <p className="mx-auto mt-5 max-w-lg text-lg text-paper/60">
-              Send us the unit details and your target opening date — we&apos;ll respond with a
-              scoped timeline.
+              Send us your drawings, the unit details, and your target opening date — we&apos;ll
+              respond with a scoped timeline.
             </p>
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <Button href="/contact" size="lg">

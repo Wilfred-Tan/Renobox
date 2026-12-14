@@ -1,5 +1,7 @@
 import {
-  WrenchScrewdriverIcon,
+  ClipboardDocumentCheckIcon,
+  HomeModernIcon,
+  PencilSquareIcon,
   UserGroupIcon,
   BuildingOfficeIcon,
   SparklesIcon,
@@ -21,15 +23,16 @@ import { ClientLogoMarquee } from "@/components/sections/ClientLogoMarquee";
 import { site } from "@/lib/data/site";
 import { projects } from "@/lib/data/projects";
 
-// Hand-picked, not a blind first-N slice — Suntec City has no photos yet, so
-// it's excluded here even though it'd otherwise be in chronological range.
+// Hand-picked to lead with brand and corporate work (our core market as a main
+// contractor) — residential lives on its own page. Suntec City has no photos
+// yet, so it's excluded.
 const featuredSlugs = [
-  "september-coffee",
-  "office-mbfc",
   "kfc-plq",
+  "office-mbfc",
   "pizza-hut-tiong-bahru",
-  "residential-potong-pasir",
-  "residential-bidadari",
+  "kfc-downtown-east",
+  "september-coffee",
+  "office-toa-payoh",
 ];
 const featuredProjects = featuredSlugs
   .map((slug) => projects.find((p) => p.slug === slug))
@@ -38,21 +41,27 @@ const featuredProjects = featuredSlugs
 // Hand-picked across all projects in each category — not a generic slice —
 // for the "What We Do" slideshow cards. Update if a stronger shot turns up.
 const commercialShowcase = [
-  "/images/portfolio/september-coffee/1.jpg",
   "/images/portfolio/kfc-amk/2.jpg",
+  "/images/portfolio/september-coffee/1.jpg",
   "/images/portfolio/kfc-downtown-east/2.jpg",
   "/images/portfolio/pizza-hut-tiong-bahru/1.jpg",
-  "/images/portfolio/office-mbfc/1.jpg",
+  "/images/portfolio/kfc-plq/3.jpg",
 ];
-const residentialShowcase = [
-  "/images/portfolio/residential-potong-pasir/1.jpg",
-  "/images/portfolio/residential-bidadari/4.jpg",
-  "/images/portfolio/residential-potong-pasir/4.jpg",
-  "/images/portfolio/residential-bidadari/1.jpg",
-  "/images/portfolio/residential-potong-pasir/3.jpg",
+const officeShowcase = [
+  "/images/portfolio/office-mbfc/1.jpg",
+  "/images/portfolio/office-toa-payoh/1.jpg",
+  "/images/portfolio/office-mbfc/3.jpg",
+  "/images/portfolio/office-toa-payoh/2.jpg",
+  "/images/portfolio/office-mbfc/2.jpg",
 ];
 
 const whyUsItems = [
+  {
+    icon: ClipboardDocumentCheckIcon,
+    title: "Built to Your Drawings",
+    description:
+      "We execute your design and brand standards as drawn — materials, finishes, and details — working alongside your in-house design team or appointed interior designer.",
+  },
   {
     icon: BuildingOfficeIcon,
     title: "Our In-House Factory",
@@ -61,21 +70,15 @@ const whyUsItems = [
   },
   {
     icon: SparklesIcon,
-    title: "Experience With Complex Projects",
+    title: "Trusted by Major F&B Brands",
     description:
-      "We've delivered multiple flagship outlets for major F&B operators — projects with a broader scope of work and more exacting standards of workmanship and design than a standard fit-out.",
-  },
-  {
-    icon: WrenchScrewdriverIcon,
-    title: "On-Time, On-Budget Delivery",
-    description:
-      "Renovation execution is our core trade — for homeowners, brands, and the design firms who trust us to build what they've drawn.",
+      "We've delivered multiple outlets for national F&B chains — projects with exacting brand standards, landlord requirements, and opening dates that don't move.",
   },
   {
     icon: UserGroupIcon,
-    title: "Dedicated Project Management",
+    title: "One Point of Contact",
     description:
-      "A single point of contact coordinates every trade and keeps you updated without you having to chase.",
+      "A dedicated project manager coordinates every trade, the landlord, and authority submissions — and keeps your team updated without you having to chase.",
   },
 ];
 
@@ -86,8 +89,19 @@ const secondarySegments = [
     href: "/partnerships",
     icon: UserGroupIcon,
     title: "Design Firm Partnerships",
-    description:
-      "Main-contractor support for ID firms — from full execution to specialist trade support.",
+    description: "Main-contractor support for interior design firms executing their clients' projects.",
+  },
+  {
+    href: "/contact",
+    icon: PencilSquareIcon,
+    title: "Design Support",
+    description: "No design team? We can prepare the design and drawings, then build them under one contract.",
+  },
+  {
+    href: "/residential",
+    icon: HomeModernIcon,
+    title: "Residential Renovation",
+    description: "HDB, condo, and landed homes — the same team and standards, for homeowners.",
   },
   {
     href: "/contact",
@@ -121,27 +135,25 @@ export default function HomePage() {
         <Container size="wide" className="pt-40 pb-20 md:pt-48 md:pb-28">
           <p className="mb-6 flex animate-fade-up items-center gap-3 text-xs font-semibold tracking-[0.25em] text-gold-bright uppercase drop-shadow-[0_1px_6px_rgba(0,0,0,0.65)]">
             <span className="h-px w-8 bg-gold-bright" />
-            Renovation &amp; Fit-Out &middot; Singapore
+            Main Contractor &middot; Singapore
           </p>
           <h1 className="max-w-4xl animate-fade-up text-5xl leading-[1.02] font-semibold tracking-tight text-balance text-paper [animation-delay:120ms] font-heading md:text-7xl lg:text-8xl">
-            We renovate spaces people{" "}
+            Your design,{" "}
             <span className="text-gold-bright drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)]">
-              remember.
+              built to spec.
             </span>
           </h1>
           <p className="mt-8 max-w-xl animate-fade-up text-lg leading-relaxed text-paper/70 [animation-delay:240ms] md:text-xl">
-            {site.name}
-            {" "}
-            delivers commercial fit-outs for brand teams and interior design firms across
-            Singapore, backed by a proven track record in residential renovation — plus bespoke
-            furniture and design support when you need it.
+            {site.name}{" "}is the main contractor for F&amp;B chains, retailers, and corporate
+            offices across Singapore — executing your own design team&apos;s drawings, backed by
+            our in-house factory. Design support available when you need it.
           </p>
           <div className="mt-10 flex animate-fade-up flex-col gap-4 [animation-delay:360ms] sm:flex-row">
-            <Button href="/portfolio" size="lg">
-              View Our Work
+            <Button href="/contact" size="lg">
+              Send Us Your Drawings
             </Button>
-            <Button href="/contact" size="lg" variant="on-dark">
-              Get a Quote
+            <Button href="/portfolio" size="lg" variant="on-dark">
+              View Our Work
             </Button>
           </div>
           <div className="mt-16 flex animate-fade-up flex-wrap items-center gap-x-8 gap-y-3 border-t border-paper/10 pt-8 text-xs font-medium tracking-wide text-paper/50 uppercase [animation-delay:480ms]">
@@ -151,6 +163,21 @@ export default function HomePage() {
           </div>
         </Container>
         </ScrollParallax>
+      </section>
+
+      {/* Corporate clients — our strongest proof, so it comes straight after the hero */}
+      <section className="py-20 md:py-24">
+        <Container size="wide">
+          <RevealOnScroll>
+            <SectionHeading
+              eyebrow="Trusted By"
+              title="The brands who trust us to build."
+            />
+          </RevealOnScroll>
+          <RevealOnScroll delay={100} className="mt-12">
+            <ClientLogoMarquee />
+          </RevealOnScroll>
+        </Container>
       </section>
 
       {/* Stat bar */}
@@ -200,27 +227,27 @@ export default function HomePage() {
           <RevealOnScroll>
             <SectionHeading
               eyebrow="What We Do"
-              title="Commercial fit-outs are our focus."
-              description="We're built primarily around commercial and F&B fit-outs — restaurants, retail, and offices with hard opening-day deadlines — and bring that same rigour to residential renovation, where we've built a proven track record from HDB units to full landed homes."
+              title="Main contractor for brands, first."
+              description="Our core work is executing commercial fit-outs designed by our clients' own teams or appointed interior designers — F&B outlets, retail stores, and corporate offices with hard opening-day deadlines."
             />
           </RevealOnScroll>
           <div className="mt-14 grid gap-8 md:grid-cols-2">
             <RevealOnScroll delay={80}>
               <ServiceCard
                 href="/commercial"
-                title="Commercial & F&B Fit-Outs"
-                imageLabel="Commercial & F&B"
+                title="F&B & Retail Fit-Outs"
+                imageLabel="F&B & Retail"
                 images={commercialShowcase}
-                description="Restaurants, cafes, retail, and offices — for landlords, brand teams, and design firms — built around licensing timelines and opening-day deadlines."
+                description="Restaurants, cafes, and retail outlets for brand teams and their designers — built to your drawings, around licensing timelines and opening-day deadlines."
               />
             </RevealOnScroll>
             <RevealOnScroll delay={160}>
               <ServiceCard
-                href="/residential"
-                title="Residential Renovation"
-                imageLabel="Residential"
-                images={residentialShowcase}
-                description="A proven track record across HDB, condo, and landed renovations — from space planning through custom carpentry and bespoke furniture to final handover."
+                href="/commercial"
+                title="Corporate Office Fit-Outs"
+                imageLabel="Corporate Offices"
+                images={officeShowcase}
+                description="Full-floor and phased office fit-outs for corporate clients — planned around your working hours so your team stays operational."
               />
             </RevealOnScroll>
           </div>
@@ -230,7 +257,7 @@ export default function HomePage() {
           </p>
           <div className="mt-6 grid gap-6 sm:grid-cols-2">
             {secondarySegments.map((item, i) => (
-              <RevealOnScroll key={item.href} delay={i * 100}>
+              <RevealOnScroll key={item.title} delay={(i % 2) * 100}>
                 <Link
                   href={item.href}
                   className="group flex items-start gap-4 border border-ink/10 p-6 transition-colors duration-300 hover:border-gold/40"
@@ -253,21 +280,6 @@ export default function HomePage() {
               </RevealOnScroll>
             ))}
           </div>
-        </Container>
-      </section>
-
-      {/* Corporate clients — credibility signal, right after the segment picker */}
-      <section className="py-20 md:py-24">
-        <Container size="wide">
-          <RevealOnScroll>
-            <SectionHeading
-              eyebrow="Trusted By"
-              title="Brands and corporates who've built with us."
-            />
-          </RevealOnScroll>
-          <RevealOnScroll delay={100} className="mt-12">
-            <ClientLogoMarquee />
-          </RevealOnScroll>
         </Container>
       </section>
 
@@ -333,15 +345,15 @@ export default function HomePage() {
         <Container size="default" className="text-center">
           <RevealOnScroll>
             <h2 className="font-heading text-4xl font-semibold text-balance text-paper md:text-5xl">
-              Ready to start your project?
+              Have drawings ready?
             </h2>
             <p className="mx-auto mt-5 max-w-lg text-lg text-paper/60">
-              Tell us about your space and timeline — we&apos;ll come back with a clear scope and
-              a competitively priced quote.
+              Send us your drawings, scope, and opening date — we&apos;ll come back with a clear,
+              competitively priced quote.
             </p>
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <Button href="/contact" size="lg">
-                Request a Quote
+                Send Us Your Drawings
               </Button>
               <Button href={site.phoneHref} size="lg" variant="on-dark">
                 Call {site.phoneDisplay}

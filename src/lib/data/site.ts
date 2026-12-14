@@ -3,9 +3,9 @@ export const siteUrl = "https://www.renobox.sg";
 export const site = {
   name: "Reno Box",
   legalName: "Reno Box Pte Ltd",
-  tagline: "Renovation & Build, Singapore",
+  tagline: "Main Contractor for Commercial Fit-Outs, Singapore",
   shortDescription:
-    "We deliver commercial fit-outs and residential renovations across Singapore — for homeowners, brands, and design firms — on time and on budget.",
+    "Main contractor for F&B chains, retailers, and corporate offices in Singapore — executing your own design team's drawings, with design support and residential renovation also available.",
   phoneDisplay: "+65 9679 1538",
   phoneHref: "tel:+6596791538",
   // Office landline — shown alongside the mobile number on the Contact page.
