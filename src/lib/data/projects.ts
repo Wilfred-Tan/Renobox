@@ -35,7 +35,7 @@ export const projects: Project[] = [
       "A gelato café on Joo Chiat Road, wrapped floor to ceiling in tonal terracotta limewash and centred on a shoji-inspired light ceiling above the counter.",
     description: [
       "This fit-out for Muted turned a Joo Chiat shophouse unit into a single-tone gelato café, with limewash walls and ceiling, terracotta floor tiles, and concealed cove lighting that washes each wall in warm light.",
-      "The centrepiece is a suspended shoji-inspired light feature: a dark timber frame set with translucent panels that glow softly over the service counter, giving the room its focal point. Beneath it, a ribbed glazed-tile counter with a timber top holds the gelato display.",
+      "The centrepiece is a suspended shoji-inspired light feature over the service counter. We built the dark timber frame and supporting structure that hold its translucent panels, which glow softly and give the room its focal point. Beneath it, a ribbed glazed-tile counter with a timber top holds the gelato display.",
       "Built-in timber bench seating runs along the shopfront glazing inside and out, lining the covered walkway at the front of the café.",
     ],
     images: [
