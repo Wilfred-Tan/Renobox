@@ -42,7 +42,7 @@ const featuredProjects = featuredSlugs
 // for the "What We Do" slideshow cards. Update if a stronger shot turns up.
 const commercialShowcase = [
   "/images/portfolio/muted-joo-chiat/muted-03.jpg",
-  "/images/portfolio/kfc-amk/2.jpg",
+  "/images/portfolio/kfc-plq/5.jpg",
   "/images/portfolio/september-coffee/1.jpg",
   "/images/portfolio/kfc-downtown-east/2.jpg",
   "/images/portfolio/pizza-hut-tiong-bahru/1.jpg",
