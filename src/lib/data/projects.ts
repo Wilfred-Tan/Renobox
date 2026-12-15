@@ -50,7 +50,6 @@ export const projects: Project[] = [
       "/images/portfolio/muted-joo-chiat/muted-09.jpg",
       "/images/portfolio/muted-joo-chiat/muted-10.jpg",
       "/images/portfolio/muted-joo-chiat/muted-11.jpg",
-      "/images/portfolio/muted-joo-chiat/muted-12.jpg",
       "/images/portfolio/muted-joo-chiat/muted-13.jpg",
     ],
   },
@@ -228,6 +227,9 @@ export const projects: Project[] = [
     images: [
       "/images/portfolio/pizza-hut-tiong-bahru/1.jpg",
       "/images/portfolio/pizza-hut-tiong-bahru/2.jpg",
+      "/images/portfolio/pizza-hut-tiong-bahru/3.jpg",
+      "/images/portfolio/pizza-hut-tiong-bahru/4.jpg",
+      "/images/portfolio/pizza-hut-tiong-bahru/5.jpg",
     ],
   },
   {

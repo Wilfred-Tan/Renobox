@@ -46,8 +46,9 @@ const commercialShowcase = [
   "/images/portfolio/september-coffee/1.jpg",
   "/images/portfolio/kfc-downtown-east/2.jpg",
   "/images/portfolio/pizza-hut-tiong-bahru/1.jpg",
+  "/images/portfolio/pizza-hut-tiong-bahru/5.jpg",
   "/images/portfolio/muted-joo-chiat/muted-01.jpg",
-  "/images/portfolio/kfc-plq/3.jpg",
+  "/images/portfolio/pizza-hut-tiong-bahru/4.jpg",
 ];
 const officeShowcase = [
   "/images/portfolio/office-mbfc/1.jpg",

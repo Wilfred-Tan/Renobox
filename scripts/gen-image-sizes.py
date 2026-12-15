@@ -9,6 +9,7 @@ Run from the repo root:  python scripts/gen-image-sizes.py
 """
 
 import os
+import re
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -21,7 +22,11 @@ for slug in sorted(os.listdir(SRC_DIR)):
     d = os.path.join(SRC_DIR, slug)
     if not os.path.isdir(d):
         continue
-    for f in sorted(os.listdir(d), key=lambda x: int(x.split(".")[0])):
+    # Natural sort, so "10.jpg" follows "9.jpg" and named files ("muted-04.jpg") work too.
+    def natural(x):
+        return [int(t) if t.isdigit() else t for t in re.split(r"(\d+)", x)]
+
+    for f in sorted(os.listdir(d), key=natural):
         w, h = Image.open(os.path.join(d, f)).size
         rows.append((f"/images/portfolio/{slug}/{f}", w, h))
 
