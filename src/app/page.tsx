@@ -27,10 +27,10 @@ import { projects } from "@/lib/data/projects";
 // contractor) — residential lives on its own page. Suntec City has no photos
 // yet, so it's excluded.
 const featuredSlugs = [
+  "muted-joo-chiat",
   "kfc-plq",
   "office-mbfc",
   "pizza-hut-tiong-bahru",
-  "kfc-downtown-east",
   "september-coffee",
   "office-toa-payoh",
 ];
@@ -41,10 +41,12 @@ const featuredProjects = featuredSlugs
 // Hand-picked across all projects in each category — not a generic slice —
 // for the "What We Do" slideshow cards. Update if a stronger shot turns up.
 const commercialShowcase = [
+  "/images/portfolio/muted-joo-chiat/muted-03.jpg",
   "/images/portfolio/kfc-amk/2.jpg",
   "/images/portfolio/september-coffee/1.jpg",
   "/images/portfolio/kfc-downtown-east/2.jpg",
   "/images/portfolio/pizza-hut-tiong-bahru/1.jpg",
+  "/images/portfolio/muted-joo-chiat/muted-01.jpg",
   "/images/portfolio/kfc-plq/3.jpg",
 ];
 const officeShowcase = [
