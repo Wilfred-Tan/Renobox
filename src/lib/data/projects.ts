@@ -28,13 +28,13 @@ export const projects: Project[] = [
     slug: "muted-joo-chiat",
     title: "Muted",
     category: "commercial",
-    type: "F&B — Gelato & Coffee",
+    type: "F&B — Gelato Café",
     location: "Joo Chiat Road",
     year: "2026",
     summary:
-      "A gelato and coffee shop on Joo Chiat Road, wrapped floor to ceiling in a tonal terracotta finish beneath a backlit timber-grid ceiling.",
+      "A gelato café on Joo Chiat Road, wrapped floor to ceiling in tonal terracotta limewash beneath a backlit timber-grid ceiling.",
     description: [
-      "This fit-out for Muted turned a Joo Chiat shophouse unit into a single-tone gelato and coffee bar, with textured plaster walls and ceiling, terracotta floor tiles, and concealed cove lighting that washes each wall in warm light.",
+      "This fit-out for Muted turned a Joo Chiat shophouse unit into a single-tone gelato café, with limewash walls and ceiling, terracotta floor tiles, and concealed cove lighting that washes each wall in warm light.",
       "At its centre, a ribbed glazed-tile service counter with a timber top sits beneath a backlit timber-grid ceiling feature, while built-in timber bench seating lines the covered walkway out front.",
     ],
     images: [
