@@ -11,6 +11,8 @@ export const clients: Client[] = [
   { name: "Pizza Hut", logo: "/images/logos/pizza-hut.png" },
   { name: "Burger King", logo: "/images/logos/burger-king.png" },
   { name: "Häagen-Dazs", logo: "/images/logos/haagen-dazs.png" },
+  // Wide wordmark trimmed tight, so it gets the same extra padding as KFC.
+  { name: "Muted", logo: "/images/logos/muted.png", logoClassName: "md:px-6 md:py-7" },
   { name: "September Coffee", logo: "/images/logos/september-coffee.jpg" },
   { name: "June Coffee", logo: "/images/logos/june-coffee.png" },
   { name: "Tully's Coffee", logo: "/images/logos/tullys-coffee.png" },
