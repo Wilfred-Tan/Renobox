@@ -45,6 +45,7 @@ export const trackRecord: TrackRecordCategory[] = [
     title: "Restaurants & Cafés",
     description: "Single-site F&B fit-outs, from coffee bars to steakhouses.",
     items: [
+      { name: "Muted", slug: "muted-joo-chiat" },
       { name: "September Coffee", slug: "september-coffee" },
       { name: "Black Angus Steakhouse" },
       { name: "Dean & DeLuca" },

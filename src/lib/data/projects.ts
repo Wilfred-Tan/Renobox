@@ -25,6 +25,33 @@ export type Project = {
 // category. Ties at month granularity keep a stable relative order.
 export const projects: Project[] = [
   {
+    slug: "muted-joo-chiat",
+    title: "Muted",
+    category: "commercial",
+    type: "F&B — Gelato & Coffee",
+    location: "Joo Chiat Road",
+    year: "2026",
+    summary:
+      "A gelato and coffee shop on Joo Chiat Road, wrapped floor to ceiling in a tonal terracotta finish beneath a backlit timber-grid ceiling.",
+    description: [
+      "This fit-out for Muted turned a Joo Chiat shophouse unit into a single-tone gelato and coffee bar, with textured plaster walls and ceiling, terracotta floor tiles, and concealed cove lighting that washes each wall in warm light.",
+      "At its centre, a ribbed glazed-tile service counter with a timber top sits beneath a backlit timber-grid ceiling feature, while built-in timber bench seating lines the covered walkway out front.",
+    ],
+    images: [
+      "/images/portfolio/muted-joo-chiat/1.jpg",
+      "/images/portfolio/muted-joo-chiat/2.jpg",
+      "/images/portfolio/muted-joo-chiat/3.jpg",
+      "/images/portfolio/muted-joo-chiat/4.jpg",
+      "/images/portfolio/muted-joo-chiat/5.jpg",
+      "/images/portfolio/muted-joo-chiat/6.jpg",
+      "/images/portfolio/muted-joo-chiat/7.jpg",
+      "/images/portfolio/muted-joo-chiat/8.jpg",
+      "/images/portfolio/muted-joo-chiat/9.jpg",
+      "/images/portfolio/muted-joo-chiat/10.jpg",
+      "/images/portfolio/muted-joo-chiat/11.jpg",
+    ],
+  },
+  {
     slug: "september-coffee",
     title: "September Coffee",
     category: "commercial",
