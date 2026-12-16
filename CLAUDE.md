@@ -53,3 +53,31 @@ Most of `src/lib/data/site.ts` is now real (brand name, phone, WhatsApp, address
 - `site.socials` (Instagram/Facebook/LinkedIn) are still generic placeholder URLs — swap in real profile links when available.
 - `site.certifications`: BCA Registered Contractor is confirmed; CaseTrust was removed because it isn't held. Don't add accreditations, licensing claims, or SFA/URA/fire-safety wording unless the owner confirms them.
 - The `QuoteForm` (`src/components/forms/QuoteForm.tsx`) now sends real enquiries through `src/app/api/enquiry/route.ts` via Resend, to `william@renobox.com.sg` (BCC `wilfredtanwy@gmail.com`). Requires `RESEND_API_KEY` (and, once the `renobox.sg` sending domain is verified in Resend, `RESEND_FROM_ADDRESS`) set in the environment — see `.env.example`. The `ReviewForm` (`src/components/forms/ReviewForm.tsx`) still only simulates success and has the same gap.
+
+## Content rules (owner decisions — keep these)
+
+- **Positioning:** main contractor for brands first (F&B, retail, corporate offices), executing clients' own or their designers' drawings. Residential stays secondary; design support is a smaller option. Refurbishments and counter/furniture fabrication (own factory) are confirmed capabilities.
+- **Never name Starbucks** — it appears as "International coffee chain" (its locations are fine). Corporate office clients are described generically, never named.
+- **No claims:** no warranty periods, capacity figures, or turnaround times ("it's case by case"). No licensing mentions anywhere. Keep "BCA Registered Contractor", HDB permit applications and MCST approvals.
+- **Phones:** call buttons (nav + homepage CTA) use the office landline `site.landlinePhone*` (+65 6789 7338); WhatsApp uses the mobile (+65 9679 1538); the footer shows both, labelled.
+- **Photos:** no people (including reflections/customers/staff) and nothing messy (boxes, mops, tools, promo stands). Light cropping is fine. Prefer wide views that show the space over abstract close-ups. Keep galleries even (see below).
+- **Nothing goes live without the owner's explicit OK.** Work on a branch; `main` is what GoDaddy deploys.
+
+## Adding or changing project photos
+
+1. Originals go in `Project Photos/<category>/<brand>/<YYYY MM - Brand @ Location>/`. Logos' originals go in `Project Logos/`.
+2. Web copies go in `public/images/portfolio/<slug>/` — max 2000px long edge, JPEG q85 progressive. The first image in `projects.ts` `images[]` is the cover.
+3. **Replacing a file at the same path serves the stale version** (next/image cache) — give replacements a new filename instead.
+4. Run `python scripts/gen-image-sizes.py` after any photo change. It regenerates `src/lib/data/image-sizes.ts`; the gallery uses it to give landscape photos a full-width tile and pair portraits two to a row. Arrange so the portraits come out even (no empty cell).
+5. Homepage picks are hand-curated in `src/app/page.tsx`: `featuredSlugs` (6 projects) and `commercialShowcase` / `officeShowcase` (slideshow photos).
+6. Brand logos: `src/lib/data/clients.ts` (logo strip on home + About) and `src/lib/data/brands.ts` (Main Contractor table — multi-location brands only). Logo tiles are light with `mix-blend-multiply`, so logos should be dark-on-white (convert white-on-colour logos). Single-outlet brands go in `src/lib/data/trackRecord.ts`.
+
+## Previewing on the owner's Windows PC
+
+The owner previews in PowerShell from `C:\Users\wilfr\Desktop\Claude Code` (`npm.ps1` is blocked — always use `npm.cmd`): `git pull`, `Remove-Item -Recurse -Force .next`, `npm.cmd run build`, `npm.cmd start`, then http://localhost:3000. Common snags: a new PowerShell window starts in `C:\Users\wilfr` (cd first); `EADDRINUSE` means an old server is still running (Ctrl+C it); an unstyled page means a stale `.next` (delete and rebuild); `git pull` aborts if an untracked local file is in the way. The quote form on a local preview sends **real** emails via Resend — don't submit test enquiries. Never print or share the `RESEND_API_KEY` from `.env.local`.
+
+## Open items
+
+- Social links are placeholders; `ReviewForm` has no backend; GA4 not set up; the Resend API key should be rotated.
+- KFC Ang Mo Kio's 2nd gallery photo has a seated diner — swap for an edited version (object-erase) if the owner supplies one.
+- Pizza Hut Downtown East has only 2 usable photos; most originals are mid-construction.
