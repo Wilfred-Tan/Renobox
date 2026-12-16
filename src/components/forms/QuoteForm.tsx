@@ -97,8 +97,8 @@ export function QuoteForm() {
         <CheckCircleIcon className="h-12 w-12 text-gold-deep" aria-hidden="true" />
         <h3 className="font-heading text-2xl font-semibold text-ink">Enquiry received</h3>
         <p className="max-w-sm text-muted">
-          Thank you! A member of our team will get back to you within one business day. For
-          anything urgent, reach us directly on WhatsApp.
+          Thank you! A member of our team will be in touch soon. For anything urgent, reach
+          us directly on WhatsApp.
         </p>
       </div>
     );
