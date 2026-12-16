@@ -34,7 +34,7 @@ Marketing site for a Singapore renovation firm serving two audiences (commercial
 - `ui/` — primitives (`Button`, `Container`, `SectionHeading`, `Badge`, `PlaceholderImage`, `StatCounter`, `RevealOnScroll`, `CornerFrame`).
 - `cards/`, `sections/`, `layout/`, `forms/` — composed from primitives.
 - `Button` is polymorphic: pass `href` → renders `next/link`, otherwise a `<button>`; variants `primary | secondary | on-dark | ghost`. `cn()` (`src/lib/utils.ts`, clsx + tailwind-merge) is the class-merging helper. Path alias `@/*` → `src/*`.
-- Client components are the exception, used only where an effect is required (`Nav`, `RevealOnScroll`, `StatCounter`, `TestimonialCarousel`, `PortfolioGrid`, `QuoteForm`); scroll/reveal/count-up all use `IntersectionObserver`. Everything else is a Server Component.
+- Client components are the exception, used only where an effect is required (`Nav`, `RevealOnScroll`, `StatCounter`, `TestimonialCarousel`, `PortfolioGrid`, `QuoteForm`, `ClientLogoMarquee` — drag/swipe-scrollable logo rows driven by `requestAnimationFrame`); scroll/reveal/count-up all use `IntersectionObserver`. Everything else is a Server Component.
 
 **Content lives in `src/lib/data/`, not in pages** — `site.ts` (brand, contact, stats, `whatsappHref`, `siteUrl`), `projects.ts` (portfolio + `getProjectBySlug`, drives `/portfolio/[slug]` via `generateStaticParams`), `testimonials.ts`, `nav.ts`. Pages/components import from here so copy changes happen in one place. `sitemap.ts` and `robots.ts` also read from this data.
 

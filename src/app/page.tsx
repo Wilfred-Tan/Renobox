@@ -40,15 +40,21 @@ const featuredProjects = featuredSlugs
 
 // Hand-picked across all projects in each category — not a generic slice —
 // for the "What We Do" slideshow cards. Update if a stronger shot turns up.
+// Ordered so no two neighbouring slides come from the same outlet, which
+// makes the run read as many projects rather than a few.
 const commercialShowcase = [
   "/images/portfolio/muted-joo-chiat/muted-03.jpg",
   "/images/portfolio/kfc-plq/5.jpg",
   "/images/portfolio/september-coffee/1.jpg",
-  "/images/portfolio/kfc-downtown-east/2.jpg",
   "/images/portfolio/pizza-hut-tiong-bahru/1.jpg",
-  "/images/portfolio/pizza-hut-tiong-bahru/5.jpg",
+  "/images/portfolio/kfc-amk/1.jpg",
   "/images/portfolio/muted-joo-chiat/muted-01.jpg",
-  "/images/portfolio/pizza-hut-tiong-bahru/4.jpg",
+  "/images/portfolio/kfc-downtown-east/2.jpg",
+  "/images/portfolio/september-coffee/11.jpg",
+  "/images/portfolio/pizza-hut-tiong-bahru/5.jpg",
+  "/images/portfolio/kfc-csp/2.jpg",
+  "/images/portfolio/muted-joo-chiat/muted-06.jpg",
+  "/images/portfolio/september-coffee/5.jpg",
 ];
 const officeShowcase = [
   "/images/portfolio/office-mbfc/1.jpg",
