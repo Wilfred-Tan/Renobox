@@ -16,7 +16,7 @@ import { whatsappHref } from "@/lib/data/site";
 export const metadata: Metadata = {
   title: "Interior Design Firm Partnerships",
   description:
-    "Main-contractor support for interior design firms in Singapore — end-to-end renovation execution backed by our own factory and a network of specialist trade partners.",
+    "Main-contractor support for interior design firms in Singapore. We handle the full renovation, backed by our own factory and a network of specialist trade partners.",
 };
 
 const capabilities = [
@@ -24,7 +24,7 @@ const capabilities = [
     icon: BuildingOffice2Icon,
     title: "End-to-End Main Contractor",
     description:
-      "One contractor for the full scope — structural work, M&E, and finishes — so you're not chasing multiple vendors across a single project.",
+      "One contractor for the full scope, from structural work and M&E to finishes, so you're not chasing multiple vendors across a single project.",
   },
   {
     icon: BuildingOfficeIcon,
@@ -36,7 +36,7 @@ const capabilities = [
     icon: UserGroupIcon,
     title: "A Wide Specialist Network",
     description:
-      "For anything outside our core trades, we bring in vetted specialist partners at rates we've already negotiated — not marked up on your behalf.",
+      "For anything outside our core trades, we bring in vetted specialist partners at rates we've already negotiated, with no mark-up added on your behalf.",
   },
 ];
 
@@ -44,17 +44,17 @@ const faqItems = [
   {
     question: "Do you work directly with our client, or only through us?",
     answer:
-      "Either way — we can liaise directly with your client under your direction, or work solely through your team. We'll follow whatever reporting structure you set.",
+      "Either way. We can liaise directly with your client under your direction, or work solely through your team. We'll follow whatever reporting structure you set.",
   },
   {
     question: "Will you build to our drawings as they are?",
     answer:
-      "Yes — building to the designer's drawings is our core work. If something on site affects buildability or cost, we raise it with you first rather than changing it ourselves.",
+      "Yes. Building to the designer's drawings is our core work. If something on site affects buildability or cost, we raise it with you first rather than changing it ourselves.",
   },
   {
     question: "Can you take on just the furniture fabrication for a project?",
     answer:
-      "Yes — we can act as a sub-contractor purely for furniture fabrication, building to your drawings and specs while you retain the main contract.",
+      "Yes. We can act as a sub-contractor purely for furniture fabrication, building to your drawings and specs while you retain the main contract.",
   },
   {
     question: "Who coordinates the trades and building requirements?",
@@ -69,7 +69,7 @@ export default function PartnershipsPage() {
       <PageHero
         eyebrow="Design Firm Partnerships"
         title="A main contractor your projects can rely on."
-        description="We execute renovation and fit-out projects designed by interior design firms — end-to-end, on your timeline, backed by our own in-house factory and a wide network of specialist trade partners."
+        description="We execute renovation and fit-out projects designed by interior design firms, start to finish, on your timeline, backed by our own in-house factory and a wide network of specialist trade partners."
         imageSrc="/images/portfolio/september-coffee/5.jpg"
       >
         <div className="flex flex-col gap-4 sm:flex-row">
@@ -122,7 +122,7 @@ export default function PartnershipsPage() {
               Have a project that needs a main contractor?
             </h2>
             <p className="mx-auto mt-5 max-w-lg text-lg text-paper/60">
-              Send us the drawings and scope — we&apos;ll come back with a competitively priced
+              Send us the drawings and scope, and we&apos;ll come back with a competitively priced
               quote and a timeline your client can plan around.
             </p>
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">

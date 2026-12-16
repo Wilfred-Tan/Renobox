@@ -56,7 +56,7 @@ export async function POST(request: Request) {
   const contentLength = Number(request.headers.get("content-length") ?? 0);
   if (contentLength > MAX_BODY_BYTES) {
     return NextResponse.json(
-      { error: "Attachments are too large — please keep the total under 8MB." },
+      { error: "Attachments are too large. Please keep the total under 8MB." },
       { status: 413 },
     );
   }
@@ -105,7 +105,7 @@ export async function POST(request: Request) {
   const totalSize = files.reduce((sum, file) => sum + file.size, 0);
   if (totalSize > MAX_ATTACHMENTS_BYTES) {
     return NextResponse.json(
-      { error: "Attachments are too large — please keep the total under 8MB." },
+      { error: "Attachments are too large. Please keep the total under 8MB." },
       { status: 400 },
     );
   }

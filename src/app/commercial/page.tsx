@@ -27,7 +27,7 @@ import { whatsappHref } from "@/lib/data/site";
 export const metadata: Metadata = {
   title: "Main Contractor for Commercial Fit-Outs",
   description:
-    "Main contractor for F&B chains, retailers, and corporate offices in Singapore — executing your own design team's drawings, built around your opening date.",
+    "Main contractor for F&B chains, retailers, and corporate offices in Singapore, building to your own design team's drawings around your opening date.",
 };
 
 const services = [
@@ -35,7 +35,7 @@ const services = [
     icon: RectangleGroupIcon,
     title: "Built to Your Drawings",
     description:
-      "We take your design team's or appointed ID's drawings and brand standards and build them faithfully — one contract and one point of contact across every trade on site.",
+      "We take your design team's or appointed ID's drawings and brand standards and build them faithfully, with one contract and one point of contact across every trade on site.",
   },
   {
     icon: BuildingStorefrontIcon,
@@ -73,37 +73,37 @@ const faqItems = [
   {
     question: "We already have our own design. Can you just build it?",
     answer:
-      "Yes — that's our core work. We regularly deliver as main contractor against designs from our clients' in-house teams and appointed architects or interior designers. If you need design as well, we offer that too.",
+      "Yes, that's our core work. We regularly deliver as main contractor against designs from our clients' in-house teams and appointed architects or interior designers. If you need design as well, we offer that too.",
   },
   {
     question: "Can you handle a multi-outlet roll\u2011out?",
     answer:
-      "Yes — we've built outlet after outlet for brands like KFC, Pizza Hut, and Burger King. We can take on a single site or work as part of a wider roll-out, scoped around your schedule.",
+      "Yes, we've built outlet after outlet for brands like KFC, Pizza Hut, and Burger King. We can take on a single site or work as part of a wider roll-out, scoped around your schedule.",
   },
   {
     question: "Can you refresh or refurbish an existing outlet?",
     answer:
-      "Yes — from a partial refresh to a full refit. Where the outlet needs to keep trading, we can phase works after hours or across weekends.",
+      "Yes, from a partial refresh to a full refit. Where the outlet needs to keep trading, we can phase works after hours or across weekends.",
   },
   {
     question: "Can you build our counters, seating, and fixtures?",
     answer:
-      "Yes — custom carpentry such as counters, booth seating, and display fixtures is built in our own Singapore factory to your drawings and brand specs.",
+      "Yes. Custom carpentry such as counters, booth seating, and display fixtures is built in our own Singapore factory to your drawings and brand specs.",
   },
   {
     question: "Do you deal with the landlord or mall management?",
     answer:
-      "Yes — we coordinate with landlords and mall management on fit-out guidelines, site access, and handover requirements, so you're not caught in the middle.",
+      "Yes. We coordinate with landlords and mall management on fit-out guidelines, site access, and handover requirements, so you're not caught in the middle.",
   },
   {
     question: "Who do we deal with during the project?",
     answer:
-      "One point of contact for every trade on site. We report to whoever you nominate — your operations team, your appointed designer, or your project manager.",
+      "One point of contact for every trade on site. We report to whoever you nominate: your operations team, your appointed designer, or your project manager.",
   },
   {
     question: "Can you work around our operating hours?",
     answer:
-      "Yes, where needed — we can phase works after hours or across weekends. We'll scope this with you up front.",
+      "Yes, where needed. We can phase works after hours or across weekends. We'll scope this with you up front.",
   },
   {
     question: "What do you need from us to quote?",
@@ -120,7 +120,7 @@ export default function CommercialPage() {
       <PageHero
         eyebrow="Main Contractor"
         title="Your brand's design, executed to the detail."
-        description="We're the main contractor for F&B chains, retailers, and corporate offices — building to your own design team's or appointed designer's drawings, around your opening date. Need design too? We can support that."
+        description="We're the main contractor for F&B chains, retailers, and corporate offices. We build to your own design team's or appointed designer's drawings, around your opening date. Need design too? We can support that."
         imageSrc="/images/portfolio/kfc-downtown-east/1.jpg"
       >
         <div className="flex flex-col gap-4 sm:flex-row">
@@ -180,7 +180,7 @@ export default function CommercialPage() {
             <SectionHeading
               eyebrow="Multi-Outlet Brands"
               title="Built for brands with more than one outlet."
-              description={`Over ${Math.floor(totalBrandLocations / 50) * 50} locations across ${brands.length} brands — working across multiple outlets for the same brand means we build to the same standards from one site to the next.`}
+              description={`Over ${Math.floor(totalBrandLocations / 50) * 50} locations across ${brands.length} brands. Working across multiple outlets for the same brand means we build to the same standards from one site to the next.`}
               tone="light"
             />
           </RevealOnScroll>
@@ -274,7 +274,7 @@ export default function CommercialPage() {
               Have drawings and a deadline?
             </h2>
             <p className="mx-auto mt-5 max-w-lg text-lg text-paper/60">
-              Send us your drawings, the unit details, and your target opening date — we&apos;ll
+              Send us your drawings, the unit details, and your target opening date and we&apos;ll
               respond with a scoped timeline.
             </p>
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">

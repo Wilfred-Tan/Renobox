@@ -8,7 +8,7 @@ export const commercialProcess: ProcessStepItem[] = [
   {
     title: "Drawings & Site Review",
     description:
-      "Share your design drawings, brand guidelines, and opening date. We walk the unit and review the scope with your team or appointed designer — so the plan starts from the deadline, not the other way round.",
+      "Share your design drawings, brand guidelines, and opening date. We walk the unit and review the scope with your team or appointed designer, so the plan starts from the deadline, not the other way round.",
   },
   {
     title: "Quotation & Timeline",
@@ -28,7 +28,7 @@ export const commercialProcess: ProcessStepItem[] = [
   {
     title: "Handover",
     description:
-      "A final walkthrough with your team against the drawings, then the keys — ready for opening day.",
+      "A final walkthrough with your team against the drawings, then the keys. Ready for opening day.",
   },
 ];
 
@@ -36,7 +36,7 @@ export const residentialProcess: ProcessStepItem[] = [
   {
     title: "Consultation & Site Visit",
     description:
-      "We visit your home, understand how you live, and talk through your budget and timeline — whether it's a BTO, resale flat, condo, or landed property.",
+      "We visit your home, understand how you live, and talk through your budget and timeline, whether it's a BTO, resale flat, condo, or landed property.",
   },
   {
     title: "Space Planning & 3D Visualisation",

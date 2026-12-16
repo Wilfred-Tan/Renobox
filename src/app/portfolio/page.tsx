@@ -14,7 +14,7 @@ import { site } from "@/lib/data/site";
 export const metadata: Metadata = {
   title: "Our Work",
   description:
-    "Fit-outs for F&B chains, retailers, corporate offices, and developers across Singapore — featured projects and our full track record.",
+    "Fit-outs for F&B chains, retailers, corporate offices, and developers across Singapore. Featured projects and our full track record.",
 };
 
 // Rounded down so the headline figure never overstates the list below.
@@ -32,7 +32,7 @@ export default function OurWorkPage() {
       <PageHero
         eyebrow="Our Work"
         title="Built across Singapore, outlet by outlet."
-        description={`${brandLocationsFloor}+ brand locations and ${site.stats[1].value}+ projects over ${site.stats[0].value}+ years. A selection is photographed in detail below — followed by our full track record.`}
+        description={`${brandLocationsFloor}+ brand locations and ${site.stats[1].value}+ projects over ${site.stats[0].value}+ years. A selection is photographed in detail below, followed by our full track record.`}
         imageSrc="/images/portfolio/pizza-hut-tiong-bahru/2.jpg"
       />
 
@@ -80,7 +80,7 @@ export default function OurWorkPage() {
             <PortfolioGrid projects={projects} />
           </div>
           <p className="mt-16 text-center text-sm text-muted">
-            We&apos;re adding photos of more projects over time — the full list is below.
+            We&apos;re adding photos of more projects over time. The full list is below.
           </p>
         </Container>
       </section>

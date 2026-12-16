@@ -15,7 +15,7 @@ import { site, whatsappHref, googleMapsEmbedSrc } from "@/lib/data/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch for a competitively priced renovation or fit-out quote — WhatsApp, call, or send an enquiry.",
+    "Get in touch for a competitively priced renovation or fit-out quote by WhatsApp, phone or enquiry form.",
 };
 
 const channels: {
@@ -161,7 +161,7 @@ export default function ContactPage() {
             <div>
               <h2 className="font-heading text-3xl font-semibold text-ink">Request a Quote</h2>
               <p className="mt-3 text-muted">
-                All fields are required so we can prepare an accurate quote — this takes about two
+                All fields are required so we can prepare an accurate quote. It takes about two
                 minutes.
               </p>
               <div className="mt-10">
@@ -173,7 +173,7 @@ export default function ContactPage() {
               <div className="relative aspect-square overflow-hidden border border-ink/10">
                 <iframe
                   src={googleMapsEmbedSrc}
-                  title={`Map — ${site.address.line1}, ${site.address.line2}`}
+                  title={`Map: ${site.address.line1}, ${site.address.line2}`}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                   className="absolute inset-0 h-full w-full border-0"

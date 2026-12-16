@@ -5,7 +5,7 @@ export const site = {
   legalName: "Reno Box Pte Ltd",
   tagline: "Main Contractor for Commercial Fit-Outs, Singapore",
   shortDescription:
-    "Main contractor for F&B chains, retailers, and corporate offices in Singapore — executing your own design team's drawings, with design support and residential renovation also available.",
+    "Main contractor for F&B chains, retailers, and corporate offices in Singapore. We build to your own design team's drawings, with design support and residential renovation also available.",
   phoneDisplay: "+65 9679 1538",
   phoneHref: "tel:+6596791538",
   // Office landline — shown alongside the mobile number on the Contact page.

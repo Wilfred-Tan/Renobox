@@ -27,7 +27,7 @@ export function BrandCard({ brand }: { brand: Brand }) {
       </div>
       <p className="mt-1 font-heading text-xl font-semibold">{brand.name}</p>
       <p className="text-sm text-paper/50">
-        {brand.countLabel ? "locations — a selection below" : "locations"}
+        {brand.countLabel ? "locations, a selection below" : "locations"}
       </p>
       <ExpandableLocations
         locations={brand.locations}

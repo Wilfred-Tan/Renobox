@@ -120,7 +120,7 @@ export default async function ProjectDetailPage({
                     &ldquo;{project.testimonial.quote}&rdquo;
                   </blockquote>
                   <figcaption className="mt-4 text-sm text-muted">
-                    {project.testimonial.name} — {project.testimonial.role}
+                    {project.testimonial.name}, {project.testimonial.role}
                   </figcaption>
                 </figure>
               )}

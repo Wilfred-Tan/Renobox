@@ -88,7 +88,7 @@ export function ProjectGallery({ images, title }: { images: string[]; title: str
             >
               <Image
                 src={src}
-                alt={`${title} — photo ${index + 1}`}
+                alt={`${title}, photo ${index + 1}`}
                 fill
                 // A wide photo in the 3:2 tile is covered by HEIGHT, so it
                 // needs ~(its aspect / 1.5) more width than the tile itself.
@@ -138,7 +138,7 @@ export function ProjectGallery({ images, title }: { images: string[]; title: str
             <Image
               key={images[openIndex]}
               src={images[openIndex]}
-              alt={`${title} — photo ${openIndex + 1}`}
+              alt={`${title}, photo ${openIndex + 1}`}
               fill
               sizes="100vw"
               className="animate-[lightbox-in_250ms_ease-out] object-contain px-2 md:px-20 md:pb-8"

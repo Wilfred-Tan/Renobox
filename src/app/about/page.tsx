@@ -12,7 +12,7 @@ import { site } from "@/lib/data/site";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Renovation execution and delivery — the team behind Reno Box's work for homeowners, brands, and design firms across Singapore.",
+    "Renovation execution and delivery. Meet the team behind Reno Box's work for homeowners, brands, and design firms across Singapore.",
 };
 
 const values = [
@@ -20,7 +20,7 @@ const values = [
     icon: SparklesIcon,
     title: "Craftsmanship",
     description:
-      "We sweat the details most contractors skip — mitred skirting, consistent grout lines, doors that still close true a year on.",
+      "We sweat the details most contractors skip: mitred skirting, consistent grout lines, doors that still close true a year on.",
   },
   {
     icon: ScaleIcon,
@@ -38,7 +38,7 @@ const values = [
     icon: HandRaisedIcon,
     title: "Partnership",
     description:
-      "Every project, big or small, is treated as a relationship worth keeping past handover — many of our clients come back.",
+      "Every project, big or small, is treated as a relationship worth keeping past handover. Many of our clients come back.",
   },
 ];
 
@@ -56,7 +56,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About Us"
         title="Renovation is our trade. Delivery is our promise."
-        description="We're a Singapore-based main contractor for commercial brands, corporate offices, and the interior design firms who partner with us to execute their projects — with design support and residential renovation also available."
+        description="We're a Singapore-based main contractor for commercial brands, corporate offices, and the interior design firms who partner with us to execute their projects. Design support and residential renovation are also available."
         imageSrc="/images/portfolio/september-coffee/2.jpg"
       />
 
@@ -95,11 +95,11 @@ export default function AboutPage() {
                   landed property room by room, and interior design firms who bring us in to
                   execute what they&apos;ve designed. We also build bespoke furniture as its own
                   line of work. The same competitively priced, single-point-of-contact process
-                  applies across all of it — and if you need design done as well as built, we can
+                  applies across all of it, and if you need design done as well as built, we can
                   provide that too.
                 </p>
                 <p>
-                  Today that adds up to {site.stats[1].value}+ projects completed — including the
+                  Today that adds up to {site.stats[1].value}+ projects completed, including the
                   F&amp;B rollouts, corporate offices, and residential renovations featured in our
                   portfolio.
                 </p>
@@ -160,7 +160,7 @@ export default function AboutPage() {
               Want to see the work in person?
             </h2>
             <p className="mx-auto mt-5 max-w-lg text-lg text-paper/60">
-              Visit our showroom or start with a call — either way, we&apos;ll walk you through
+              Visit our showroom or start with a call. Either way, we&apos;ll walk you through
               past projects relevant to yours.
             </p>
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">

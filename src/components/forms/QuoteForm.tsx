@@ -23,9 +23,9 @@ const timelines = [
 // Shown for commercial and design-firm enquiries only — what a main
 // contractor needs to scope a brand's job. All optional.
 const drawingsStatuses = [
-  "Yes — drawings are ready",
+  "Yes, drawings are ready",
   "In progress with our designer",
-  "No — we'll need design support",
+  "No, we'll need design support",
 ];
 
 const inputClass =
@@ -55,7 +55,7 @@ export function QuoteForm() {
       .filter((entry): entry is File => entry instanceof File && entry.size > 0);
     const totalSize = files.reduce((sum, file) => sum + file.size, 0);
     if (totalSize > MAX_ATTACHMENTS_BYTES) {
-      setSubmitError("Your attached files are too large — please keep the total under 8MB.");
+      setSubmitError("Your attached files are too large. Please keep the total under 8MB.");
       return;
     }
 
@@ -66,7 +66,7 @@ export function QuoteForm() {
         response = await fetch("/api/enquiry", { method: "POST", body: formData });
       } catch {
         throw new Error(
-          "Network error — please check your connection and try again, or reach us directly on WhatsApp.",
+          "Network error. Please check your connection and try again, or reach us directly on WhatsApp.",
         );
       }
 
@@ -97,7 +97,7 @@ export function QuoteForm() {
         <CheckCircleIcon className="h-12 w-12 text-gold-deep" aria-hidden="true" />
         <h3 className="font-heading text-2xl font-semibold text-ink">Enquiry received</h3>
         <p className="max-w-sm text-muted">
-          Thank you — a member of our team will get back to you within one business day. For
+          Thank you! A member of our team will get back to you within one business day. For
           anything urgent, reach us directly on WhatsApp.
         </p>
       </div>
@@ -250,7 +250,7 @@ export function QuoteForm() {
           />
           <p className="mt-2 text-sm text-muted">
             {isCommercial
-              ? "Layout plans, elevations, or brand guidelines help us quote accurately. Images or PDFs, up to 8MB in total — larger sets can follow by email."
+              ? "Layout plans, elevations, or brand guidelines help us quote accurately. Images or PDFs, up to 8MB in total. Larger sets can follow by email."
               : "Photos of pieces you like, or any renders and measured drawings you already have, help us quote accurately."}
           </p>
         </Field>

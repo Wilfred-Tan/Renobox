@@ -62,7 +62,7 @@ const faqItems = [
   {
     question: "Can I stay in my home during renovation?",
     answer:
-      "For partial renovations, often yes — we'll sequence works to keep at least part of the home liveable. For full renovations or major structural works, we'll advise upfront if temporary relocation makes sense.",
+      "For partial renovations, often yes. We'll sequence works to keep at least part of the home liveable. For full renovations or major structural works, we'll advise upfront if temporary relocation makes sense.",
   },
   {
     question: "How long does a typical renovation take?",
@@ -72,12 +72,12 @@ const faqItems = [
   {
     question: "Do you help with HDB permit applications?",
     answer:
-      "Yes — HDB renovation permit submission and any required PE endorsements for hacking works are handled by our team as part of the project.",
+      "Yes. HDB renovation permit submission and any required PE endorsements for hacking works are handled by our team as part of the project.",
   },
   {
     question: "What's included in the quote?",
     answer:
-      "Every line item — materials, labour, and carpentry — is itemised before work starts. Any changes you request after that are quoted separately and approved by you before proceeding.",
+      "Every line item, from materials and labour to carpentry, is itemised before work starts. Any changes you request after that are quoted separately and approved by you before proceeding.",
   },
 ];
 
@@ -89,7 +89,7 @@ export default function ResidentialPage() {
       <PageHero
         eyebrow="Residential"
         title="A renovation that's designed around how you live."
-        description="HDB, condo, and landed homes — planned with 3D visualisation, competitively priced, and managed by one team from first sketch to key handover."
+        description="HDB, condo, and landed homes, planned with 3D visualisation, competitively priced, and managed by one team from first sketch to key handover."
         imageSrc="/images/portfolio/residential-potong-pasir/2.jpg"
       >
         <div className="flex flex-col gap-4 sm:flex-row">
@@ -189,7 +189,7 @@ export default function ResidentialPage() {
               Thinking about renovating?
             </h2>
             <p className="mx-auto mt-5 max-w-lg text-lg text-paper/60">
-              Share your unit type and move-in timeline — we&apos;ll come back with a clear scope
+              Share your unit type and move-in timeline, and we&apos;ll come back with a clear scope
               and a competitively priced quote.
             </p>
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">

@@ -49,7 +49,7 @@ export function ReviewForm() {
     setPhotos((current) => {
       const combined = [...current, ...incoming.filter((f) => f.size <= MAX_PHOTO_MB * 1024 * 1024)];
       if (combined.length > MAX_PHOTOS) {
-        setPhotoError(`Up to ${MAX_PHOTOS} photos — the rest weren't added.`);
+        setPhotoError(`Up to ${MAX_PHOTOS} photos. The rest weren't added.`);
       }
       return combined.slice(0, MAX_PHOTOS);
     });
@@ -97,7 +97,7 @@ export function ReviewForm() {
   return (
     <form onSubmit={handleSubmit} className="grid grid-cols-1 gap-6 sm:grid-cols-2">
       <p className="text-sm text-muted sm:col-span-2">
-        Submissions are reviewed by our team before publishing — we don&apos;t auto-post anything.
+        Submissions are reviewed by our team before publishing. We don&apos;t auto-post anything.
       </p>
       <Field label="Full Name" htmlFor="name">
         <input id="name" name="name" type="text" required autoComplete="name" className={inputClass} />
@@ -105,7 +105,7 @@ export function ReviewForm() {
       <Field label="Email" htmlFor="email">
         <input id="email" name="email" type="email" required autoComplete="email" className={inputClass} />
         <p className="mt-1.5 text-xs text-muted/70">
-          For us to verify the project — never published alongside your review.
+          For us to verify the project. It&apos;s never published alongside your review.
         </p>
       </Field>
       <Field label="Project Type" htmlFor="projectType">

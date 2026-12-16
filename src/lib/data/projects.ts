@@ -28,7 +28,7 @@ export const projects: Project[] = [
     slug: "muted-joo-chiat",
     title: "Muted",
     category: "commercial",
-    type: "F&B — Gelato Café",
+    type: "F&B · Gelato Café",
     location: "Joo Chiat Road",
     year: "2026",
     summary:
@@ -57,7 +57,7 @@ export const projects: Project[] = [
     slug: "september-coffee",
     title: "September Coffee",
     category: "commercial",
-    type: "F&B — Café",
+    type: "F&B · Café",
     location: "Craig Road",
     year: "2026",
     summary:
@@ -90,7 +90,7 @@ export const projects: Project[] = [
     summary:
       "A corporate office fit-out at Suntec City, delivered end-to-end from design through handover.",
     description: [
-      "This project covered a full office floor fit-out — partitioning, joinery, and M&E coordination — completed to the client's brand and workplace-standard specification.",
+      "This project covered a full office floor fit-out, including partitioning, joinery and M&E coordination, completed to the client's brand and workplace-standard specification.",
       "As with a number of our corporate clients, photography from this project isn't available for publication; details are available on request.",
     ],
     images: [],
@@ -99,7 +99,7 @@ export const projects: Project[] = [
     slug: "kfc-csp",
     title: "KFC CSP",
     category: "commercial",
-    type: "F&B — Quick Service Restaurant",
+    type: "F&B · Quick Service Restaurant",
     location: "CSP",
     year: "2026",
     summary:
@@ -144,7 +144,7 @@ export const projects: Project[] = [
       "A full landed-property renovation with a double-height living room, home theatre lounge, and private lift.",
     description: [
       "This landed home renovation spans a double-height living room with floor-to-ceiling windows and a fluted stone feature wall, a dedicated home theatre lounge, and a marble-clad foyer with a bronze-framed private lift.",
-      "Custom carpentry runs throughout — from a full built-in wardrobe wall along the corridor to a bedroom wardrobe finished with inlaid bronze detailing — kept to a consistent standard across every room.",
+      "Custom carpentry runs throughout, from a full built-in wardrobe wall along the corridor to a bedroom wardrobe with inlaid bronze detailing, all kept to a consistent standard across every room.",
     ],
     images: [
       "/images/portfolio/residential-potong-pasir/1.jpg",
@@ -159,7 +159,7 @@ export const projects: Project[] = [
     slug: "kfc-downtown-east",
     title: "KFC Downtown East",
     category: "commercial",
-    type: "F&B — Quick Service Restaurant",
+    type: "F&B · Quick Service Restaurant",
     location: "Downtown East",
     year: "2026",
     summary:
@@ -179,7 +179,7 @@ export const projects: Project[] = [
     slug: "pizza-hut-downtown-east",
     title: "Pizza Hut Downtown East",
     category: "commercial",
-    type: "F&B — Restaurant",
+    type: "F&B · Restaurant",
     location: "Downtown East",
     year: "2026",
     summary:
@@ -197,7 +197,7 @@ export const projects: Project[] = [
     slug: "kfc-amk",
     title: "KFC Ang Mo Kio",
     category: "commercial",
-    type: "F&B — Quick Service Restaurant",
+    type: "F&B · Quick Service Restaurant",
     location: "Ang Mo Kio",
     year: "2026",
     summary:
@@ -215,14 +215,14 @@ export const projects: Project[] = [
     slug: "pizza-hut-tiong-bahru",
     title: "Pizza Hut Tiong Bahru",
     category: "commercial",
-    type: "F&B — Restaurant",
+    type: "F&B · Restaurant",
     location: "Tiong Bahru",
     year: "2026",
     summary:
       "A Pizza Hut dining fit-out in Tiong Bahru, with red booth seating and bold slogan feature walls.",
     description: [
       "The dining room pairs red banquette booths with marble-top tables under a black-and-red exposed ceiling, giving the space a bright, high-energy feel.",
-      "A run of bold slogan feature walls — “Layers of Joy”, “Sliced for Sharing”, “Stacked with Joy” — turns the main wall into the room's centrepiece, finished to brand standard throughout.",
+      "A run of bold slogan feature walls (“Layers of Joy”, “Sliced for Sharing”, “Stacked with Joy”) turns the main wall into the room's centrepiece, finished to brand standard throughout.",
     ],
     images: [
       "/images/portfolio/pizza-hut-tiong-bahru/1.jpg",
@@ -240,9 +240,9 @@ export const projects: Project[] = [
     location: "Bidadari",
     year: "2026",
     summary:
-      "A dark-editorial HDB renovation in Bidadari — a matte-black kitchen, a fluted timber feature wall, and two bathrooms in contrasting stone and walnut.",
+      "A dark-toned HDB renovation in Bidadari, with a matte-black kitchen, a fluted timber feature wall, and two bathrooms in contrasting stone and walnut.",
     description: [
-      "This renovation reworked the flat into an open-plan living, dining, and kitchen space wrapped in a restrained dark palette — a wood-panelled TV feature wall, cove lighting, and a matte-black kitchen with a stone-look peninsula that doubles as a breakfast bar.",
+      "This renovation reworked the flat into an open-plan living, dining, and kitchen space wrapped in a restrained dark palette: a wood-panelled TV feature wall, cove lighting, and a matte-black kitchen with a stone-look peninsula that doubles as a breakfast bar.",
       "Custom carpentry carries the palette through, from a fluted timber wall with a backlit display niche to two bathrooms finished in deliberately different materials: travertine-toned tile with a stone vessel sink and backlit mirror in one, walnut-clad walls and a black rainfall shower in the other.",
     ],
     images: [
@@ -259,7 +259,7 @@ export const projects: Project[] = [
     slug: "kfc-compass-vale",
     title: "KFC Compass Vale",
     category: "commercial",
-    type: "F&B — Quick Service Restaurant",
+    type: "F&B · Quick Service Restaurant",
     location: "Compass Vale",
     year: "2026",
     summary:
@@ -280,7 +280,7 @@ export const projects: Project[] = [
     summary:
       "A high-end corporate office fit-out at MBFC, spanning reception, breakout lounge, and boardroom.",
     description: [
-      "This fit-out delivered a full corporate office floor — reception, breakout lounge, and boardroom — finished with warm timber panelling and a skyline-facing banquette lounge.",
+      "This fit-out delivered a full corporate office floor, covering reception, breakout lounge and boardroom, finished with warm timber panelling and a skyline-facing banquette lounge.",
       "The boardroom was built to host large meetings comfortably, with a materials palette that carries through consistently from the reception area.",
     ],
     images: [
@@ -294,13 +294,13 @@ export const projects: Project[] = [
     slug: "kfc-plq",
     title: "KFC Paya Lebar Quarter",
     category: "commercial",
-    type: "F&B — Quick Service Restaurant",
+    type: "F&B · Quick Service Restaurant",
     location: "Paya Lebar Quarter",
     year: "2025",
     summary:
       "A full KFC storefront and dining fit-out at Paya Lebar Quarter, from the entrance through to branded booth seating.",
     description: [
-      "This fit-out covered the complete customer journey — storefront entrance, order counter, and dining room — built to brand standard while holding up to daily quick-service volume.",
+      "This fit-out covered the whole outlet, from storefront and order counter to the dining room, built to brand standard while holding up to daily quick-service volume.",
       "Red-and-black booth seating, a wood-panelled feature wall, and a backlit “11 Herbs & Spices” wall anchor the dining area, finished to a standard that photographs as well as it performs.",
     ],
     images: [

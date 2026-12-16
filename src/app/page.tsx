@@ -63,25 +63,25 @@ const whyUsItems = [
     icon: ClipboardDocumentCheckIcon,
     title: "Built to Your Drawings",
     description:
-      "We execute your design and brand standards as drawn — materials, finishes, and details — working alongside your in-house design team or appointed interior designer.",
+      "We execute your design and brand standards as drawn, down to the materials, finishes and details, working alongside your in-house design team or appointed interior designer.",
   },
   {
     icon: BuildingOfficeIcon,
     title: "Our In-House Factory",
     description:
-      "A 20-strong in-house team of carpenters, painters, and masons works out of our own Singapore factory — no waiting on outside trade schedules.",
+      "A 20-strong in-house team of carpenters, painters, and masons works out of our own Singapore factory, so we're not waiting on outside trade schedules.",
   },
   {
     icon: SparklesIcon,
     title: "Trusted by Major F&B Brands",
     description:
-      "KFC, Pizza Hut, Burger King, an international coffee chain, and more — outlet after outlet, to exacting brand standards, landlord requirements, and opening dates that don't move.",
+      "KFC, Pizza Hut, Burger King, an international coffee chain and more. Outlet after outlet, to exacting brand standards, landlord requirements, and opening dates that don't move.",
   },
   {
     icon: UserGroupIcon,
     title: "One Point of Contact",
     description:
-      "A dedicated project manager coordinates every trade, the landlord, and authority submissions — and keeps your team updated without you having to chase.",
+      "A dedicated project manager coordinates every trade, the landlord, and authority submissions, and keeps your team updated without you having to chase.",
   },
 ];
 
@@ -104,7 +104,7 @@ const secondarySegments = [
     href: "/residential",
     icon: HomeModernIcon,
     title: "Residential Renovation",
-    description: "HDB, condo, and landed homes — the same team and standards, for homeowners.",
+    description: "HDB, condo and landed homes, with the same team and standards.",
   },
   {
     href: "/contact",
@@ -148,7 +148,7 @@ export default function HomePage() {
           </h1>
           <p className="mt-8 max-w-xl animate-fade-up text-lg leading-relaxed text-paper/70 [animation-delay:240ms] md:text-xl">
             {site.name}{" "}is the main contractor for F&amp;B chains, retailers, and corporate
-            offices across Singapore — executing your own design team&apos;s drawings, backed by
+            offices across Singapore. We build to your own design team&apos;s drawings, backed by
             our in-house factory. Design support available when you need it.
           </p>
           <div className="mt-10 flex animate-fade-up flex-col gap-4 [animation-delay:360ms] sm:flex-row">
@@ -231,7 +231,7 @@ export default function HomePage() {
             <SectionHeading
               eyebrow="What We Do"
               title="Main contractor for brands, first."
-              description="Our core work is executing commercial fit-outs designed by our clients' own teams or appointed interior designers — F&B outlets, retail stores, and corporate offices with hard opening-day deadlines."
+              description="Our core work is executing commercial fit-outs designed by our clients' own teams or appointed interior designers: F&B outlets, retail stores, and corporate offices with hard opening-day deadlines."
             />
           </RevealOnScroll>
           <div className="mt-14 grid gap-8 md:grid-cols-2">
@@ -241,7 +241,7 @@ export default function HomePage() {
                 title="F&B & Retail Fit-Outs"
                 imageLabel="F&B & Retail"
                 images={commercialShowcase}
-                description="Restaurants, cafes, and retail outlets for brand teams and their designers — built to your drawings and around your opening date."
+                description="Restaurants, cafes, and retail outlets for brand teams and their designers, built to your drawings and around your opening date."
               />
             </RevealOnScroll>
             <RevealOnScroll delay={160}>
@@ -250,7 +250,7 @@ export default function HomePage() {
                 title="Corporate Office Fit-Outs"
                 imageLabel="Corporate Offices"
                 images={officeShowcase}
-                description="Full-floor and phased office fit-outs for corporate clients — planned around your working hours so your team stays operational."
+                description="Full-floor and phased office fit-outs for corporate clients, planned around your working hours so your team stays operational."
               />
             </RevealOnScroll>
           </div>
@@ -294,7 +294,7 @@ export default function HomePage() {
               <SectionHeading
                 eyebrow="Selected Work"
                 title="Recent projects across Singapore."
-                description={`What's below is our more recent, best-documented work — for most of our ${site.stats[0].value}+ years, word of mouth was all the marketing this business needed. We're only now growing beyond that to reach a wider audience, so don't hesitate to ask about the projects that came before.`}
+                description={`What's below is our more recent, best-documented work. For most of our ${site.stats[0].value}+ years, word of mouth was all the marketing this business needed. We're only now growing beyond that to reach a wider audience, so don't hesitate to ask about the projects that came before.`}
                 className="max-w-xl"
               />
             </RevealOnScroll>
@@ -333,7 +333,7 @@ export default function HomePage() {
               Worked with us on a project?
             </p>
             <p className="max-w-md text-muted">
-              We&apos;d love to hear how it went — every submission is read by our team before
+              We&apos;d love to hear how it went. Every submission is read by our team before
               it&apos;s published.
             </p>
             <Button href="/leave-a-review" variant="secondary" size="lg">
@@ -351,7 +351,7 @@ export default function HomePage() {
               Have drawings ready?
             </h2>
             <p className="mx-auto mt-5 max-w-lg text-lg text-paper/60">
-              Send us your drawings, scope, and opening date — we&apos;ll come back with a clear,
+              Send us your drawings, scope and opening date, and we&apos;ll come back with a clear,
               competitively priced quote.
             </p>
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">

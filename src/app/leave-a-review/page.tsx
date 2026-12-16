@@ -14,7 +14,7 @@ export default function LeaveAReviewPage() {
       <PageHero
         eyebrow="Leave a Review"
         title="Tell us how your project went."
-        description="Whether it was a quick-service fit-out or a full home renovation, we'd like to hear about it — good or bad."
+        description="Whether it was a quick-service fit-out or a full home renovation, we'd like to hear about it, good or bad."
         imageSrc="/images/portfolio/residential-bidadari/3.jpg"
       />
 

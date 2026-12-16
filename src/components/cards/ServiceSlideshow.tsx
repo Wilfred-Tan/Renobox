@@ -58,7 +58,7 @@ export const ServiceSlideshow = forwardRef<ServiceSlideshowHandle, {
         <Image
           key={src}
           src={src}
-          alt={`${label} — photo ${i + 1} of ${images.length}`}
+          alt={`${label}, photo ${i + 1} of ${images.length}`}
           fill
           priority={priority && i === 0}
           sizes="(min-width: 768px) 50vw, 100vw"
