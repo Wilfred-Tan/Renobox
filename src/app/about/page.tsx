@@ -157,11 +157,11 @@ export default function AboutPage() {
         <Container size="default">
           <RevealOnScroll>
             <h2 className="font-heading text-4xl font-semibold text-balance text-paper md:text-5xl">
-              Want to see the work in person?
+              Want to see more of our work?
             </h2>
             <p className="mx-auto mt-5 max-w-lg text-lg text-paper/60">
-              Visit our showroom or start with a call. Either way, we&apos;ll walk you through
-              past projects relevant to yours.
+              Give us a call or send a WhatsApp message, and we&apos;ll walk you through past
+              projects similar to yours.
             </p>
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <Button href="/contact" size="lg">
