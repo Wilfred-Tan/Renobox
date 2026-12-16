@@ -22,7 +22,7 @@ const brandLocationsFloor = Math.floor(totalBrandLocations / 50) * 50;
 
 const headlineStats = [
   { value: brandLocationsFloor, suffix: "+", label: "Brand Locations" },
-  { value: brands.length, suffix: "", label: "Multi-Outlet Brands" },
+  { value: brands.length, suffix: "", label: "Brands With Multiple Outlets" },
   ...site.stats.slice().reverse(),
 ];
 
@@ -92,7 +92,7 @@ export default function OurWorkPage() {
             <SectionHeading
               eyebrow="Full Track Record"
               title="Brands we've built for, outlet by outlet."
-              description={`${brandLocationsFloor}+ locations across ${brands.length} multi-outlet brands. Gold locations have a photo gallery.`}
+              description={`${brandLocationsFloor}+ locations across ${brands.length} brands with multiple outlets. Gold locations have a photo gallery.`}
               tone="light"
             />
           </RevealOnScroll>

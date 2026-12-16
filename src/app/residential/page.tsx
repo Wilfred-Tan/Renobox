@@ -42,19 +42,19 @@ const services = [
     icon: HomeIcon,
     title: "Landed Property Renovation",
     description:
-      "Structural alterations, M&E rewiring, and full-house renovations coordinated under a single contract.",
+      "Structural alterations, M&E rewiring, and whole-home renovations coordinated under a single contract.",
   },
   {
     icon: WrenchScrewdriverIcon,
     title: "Custom Carpentry & Furniture",
     description:
-      "Purpose-built storage and furniture designed for your unit's actual dimensions, not off-the-shelf sizing.",
+      "Storage and furniture made to your unit's actual dimensions, not standard catalogue sizes.",
   },
   {
     icon: CubeTransparentIcon,
     title: "Space Planning & 3D Visualisation",
     description:
-      "See your renovation before it's built, so decisions are made on-screen rather than mid-construction.",
+      "See your renovation before it's built, so you make decisions on screen, not halfway through construction.",
   },
 ];
 
@@ -109,7 +109,7 @@ export default function ResidentialPage() {
             <SectionHeading
               eyebrow="Services"
               title="What we deliver for homeowners."
-              description="Whichever property type, the same design, quoting, and site-management process applies from start to finish."
+              description="Whichever property type, the same design, quoting and site management process applies from start to finish."
             />
           </RevealOnScroll>
           <div className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">

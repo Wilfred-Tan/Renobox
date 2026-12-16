@@ -47,19 +47,19 @@ const services = [
     icon: ShoppingBagIcon,
     title: "Retail Fit-Outs",
     description:
-      "Durable, brand-forward store environments that hold up under daily footfall without losing their finish.",
+      "Durable stores that put your brand front and centre and that hold up under daily footfall without losing their finish.",
   },
   {
     icon: BuildingOffice2Icon,
     title: "Corporate Office Fit-Outs",
     description:
-      "Full-floor and phased fit-outs planned around your working hours, so your team stays operational throughout.",
+      "Full floor and phased fit-outs planned around your working hours, so your team stays operational throughout.",
   },
   {
     icon: ClipboardDocumentCheckIcon,
     title: "Landlord & Building Coordination",
     description:
-      "Landlord fit-out guidelines and building-management requirements coordinated alongside construction, not left for you to chase separately.",
+      "Landlord fit-out guidelines and building management requirements coordinated alongside construction, not left for you to chase separately.",
   },
   {
     icon: PencilSquareIcon,
@@ -76,9 +76,9 @@ const faqItems = [
       "Yes, that's our core work. We regularly deliver as main contractor against designs from our clients' in-house teams and appointed architects or interior designers. If you need design as well, we offer that too.",
   },
   {
-    question: "Can you handle a multi-outlet roll\u2011out?",
+    question: "Can you handle a rollout across several outlets?",
     answer:
-      "Yes, we've built outlet after outlet for brands like KFC, Pizza Hut, and Burger King. We can take on a single site or work as part of a wider roll-out, scoped around your schedule.",
+      "Yes, we've built outlet after outlet for brands like KFC, Pizza Hut, and Burger King. We can take on a single site or work as part of a wider rollout, scoped around your schedule.",
   },
   {
     question: "Can you refresh or refurbish an existing outlet?",
@@ -140,7 +140,7 @@ export default function CommercialPage() {
             <SectionHeading
               eyebrow="Services"
               title="What we deliver for brands and corporates."
-              description="From a single outlet to a multi-outlet rollout, the same team stays with the project from your drawings to handover."
+              description="From a single outlet to a rollout across many, the same team stays with the project from your drawings to handover."
             />
           </RevealOnScroll>
           <div className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
@@ -178,7 +178,7 @@ export default function CommercialPage() {
         <Container size="wide">
           <RevealOnScroll>
             <SectionHeading
-              eyebrow="Multi-Outlet Brands"
+              eyebrow="Brands With Multiple Outlets"
               title="Built for brands with more than one outlet."
               description={`Over ${Math.floor(totalBrandLocations / 50) * 50} locations across ${brands.length} brands. Working across multiple outlets for the same brand means we build to the same standards from one site to the next.`}
               tone="light"

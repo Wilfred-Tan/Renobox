@@ -26,13 +26,13 @@ const values = [
     icon: ScaleIcon,
     title: "Transparency",
     description:
-      "Competitively priced quotes and plain-language contracts. If something changes mid-project, you approve the cost before we proceed.",
+      "Competitively priced quotes and contracts in plain English. If something changes during the project, you approve the cost before we proceed.",
   },
   {
     icon: ShieldCheckIcon,
     title: "Accountability",
     description:
-      "If something's our fault, we fix it. Our warranty period is honoured without you having to fight for it.",
+      "If something's our fault, we fix it, without you having to chase us for it.",
   },
   {
     icon: HandRaisedIcon,
@@ -86,7 +86,7 @@ export default function AboutPage() {
                   {site.name}
                   {" "}
                   has spent {site.stats[0].value}+ years renovating and building spaces across
-                  Singapore — long enough to have refined a process that holds up under a tight F&amp;B
+                  Singapore. That&apos;s long enough to have refined a process that holds up under a tight F&amp;B
                   opening deadline and a homeowner&apos;s evolving brief alike.
                 </p>
                 <p>
@@ -94,8 +94,8 @@ export default function AboutPage() {
                   outlets, corporate offices fitting out a full floor, homeowners renovating a
                   landed property room by room, and interior design firms who bring us in to
                   execute what they&apos;ve designed. We also build bespoke furniture as its own
-                  line of work. The same competitively priced, single-point-of-contact process
-                  applies across all of it, and if you need design done as well as built, we can
+                  line of work. You get the same competitive pricing and one point of contact
+                  on every job, and if you need design done as well as built, we can
                   provide that too.
                 </p>
                 <p>

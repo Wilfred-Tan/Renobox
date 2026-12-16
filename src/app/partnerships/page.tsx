@@ -16,13 +16,13 @@ import { whatsappHref } from "@/lib/data/site";
 export const metadata: Metadata = {
   title: "Interior Design Firm Partnerships",
   description:
-    "Main-contractor support for interior design firms in Singapore. We handle the full renovation, backed by our own factory and a network of specialist trade partners.",
+    "Main contractor support for interior design firms in Singapore. We handle the full renovation, backed by our own factory and a network of specialist trade partners.",
 };
 
 const capabilities = [
   {
     icon: BuildingOffice2Icon,
-    title: "End-to-End Main Contractor",
+    title: "Main Contractor, Start to Finish",
     description:
       "One contractor for the full scope, from structural work and M&E to finishes, so you're not chasing multiple vendors across a single project.",
   },
@@ -36,7 +36,7 @@ const capabilities = [
     icon: UserGroupIcon,
     title: "A Wide Specialist Network",
     description:
-      "For anything outside our core trades, we bring in vetted specialist partners at rates we've already negotiated, with no mark-up added on your behalf.",
+      "For anything outside our core trades, we bring in vetted specialist partners at rates we've already negotiated, without adding our own margin on top.",
   },
 ];
 
@@ -59,7 +59,7 @@ const faqItems = [
   {
     question: "Who coordinates the trades and building requirements?",
     answer:
-      "We do. As main contractor we coordinate every trade on site, along with landlord and building-management requirements, so your team can stay focused on design.",
+      "We do. As main contractor we coordinate every trade on site, along with landlord and building management requirements, so your team can stay focused on design.",
   },
 ];
 

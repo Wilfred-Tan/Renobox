@@ -92,7 +92,7 @@ const secondarySegments = [
     href: "/partnerships",
     icon: UserGroupIcon,
     title: "Design Firm Partnerships",
-    description: "Main-contractor support for interior design firms executing their clients' projects.",
+    description: "Main contractor support for interior design firms executing their clients' projects.",
   },
   {
     href: "/contact",
@@ -110,7 +110,7 @@ const secondarySegments = [
     href: "/contact",
     icon: CubeIcon,
     title: "Bespoke Furniture",
-    description: "Custom-built furniture and joinery, sized and finished for your space.",
+    description: "Custom furniture and joinery, sized and finished for your space.",
   },
 ];
 
@@ -231,7 +231,7 @@ export default function HomePage() {
             <SectionHeading
               eyebrow="What We Do"
               title="Main contractor for brands, first."
-              description="Our core work is executing commercial fit-outs designed by our clients' own teams or appointed interior designers: F&B outlets, retail stores, and corporate offices with hard opening-day deadlines."
+              description="Our core work is executing commercial fit-outs designed by our clients' own teams or appointed interior designers: F&B outlets, retail stores, and corporate offices with opening dates that can't slip."
             />
           </RevealOnScroll>
           <div className="mt-14 grid gap-8 md:grid-cols-2">
@@ -250,7 +250,7 @@ export default function HomePage() {
                 title="Corporate Office Fit-Outs"
                 imageLabel="Corporate Offices"
                 images={officeShowcase}
-                description="Full-floor and phased office fit-outs for corporate clients, planned around your working hours so your team stays operational."
+                description="Full floor and phased office fit-outs for corporate clients, planned around your working hours so your team stays operational."
               />
             </RevealOnScroll>
           </div>
@@ -294,7 +294,7 @@ export default function HomePage() {
               <SectionHeading
                 eyebrow="Selected Work"
                 title="Recent projects across Singapore."
-                description={`What's below is our more recent, best-documented work. For most of our ${site.stats[0].value}+ years, word of mouth was all the marketing this business needed. We're only now growing beyond that to reach a wider audience, so don't hesitate to ask about the projects that came before.`}
+                description={`What's below is our more recent work, the projects we have the best photos of. For most of our ${site.stats[0].value}+ years, word of mouth was all the marketing this business needed. We're only now growing beyond that to reach a wider audience, so don't hesitate to ask about the projects that came before.`}
                 className="max-w-xl"
               />
             </RevealOnScroll>

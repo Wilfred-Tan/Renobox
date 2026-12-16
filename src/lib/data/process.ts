@@ -18,7 +18,7 @@ export const commercialProcess: ProcessStepItem[] = [
   {
     title: "Coordination & Fabrication",
     description:
-      "Landlord and building-management requirements are coordinated alongside the build, while custom carpentry is fabricated in our own Singapore factory.",
+      "Landlord and building management requirements are coordinated alongside the build, while custom carpentry is fabricated in our own Singapore factory.",
   },
   {
     title: "Build & Site Management",
@@ -41,12 +41,12 @@ export const residentialProcess: ProcessStepItem[] = [
   {
     title: "Space Planning & 3D Visualisation",
     description:
-      "See your renovation before it's built, so decisions are made on-screen rather than mid-construction.",
+      "See your renovation before it's built, so you make decisions on screen, not halfway through construction.",
   },
   {
     title: "Quotation & Approvals",
     description:
-      "A competitively priced, itemised quote, with HDB permits or MCST house-rule approvals planned in from the start.",
+      "A competitively priced, itemised quote, with HDB permits or MCST house rule approvals planned in from the start.",
   },
   {
     title: "Build & Custom Carpentry",

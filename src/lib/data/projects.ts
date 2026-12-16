@@ -34,8 +34,8 @@ export const projects: Project[] = [
     summary:
       "A gelato café on Joo Chiat Road, wrapped floor to ceiling in tonal terracotta limewash and centred on a shoji-inspired light ceiling above the counter.",
     description: [
-      "This fit-out for Muted turned a Joo Chiat shophouse unit into a single-tone gelato café, with limewash walls and ceiling, terracotta floor tiles, and concealed cove lighting that washes each wall in warm light.",
-      "The centrepiece is a suspended shoji-inspired light feature over the service counter. We built the dark timber frame and supporting structure that hold its translucent panels, which glow softly and give the room its focal point. Beneath it, a ribbed glazed-tile counter with a timber top holds the gelato display.",
+      "This fit-out for Muted turned a Joo Chiat shophouse unit into a gelato café in a single tone, with limewash walls and ceiling, terracotta floor tiles, and concealed cove lighting that washes each wall in warm light.",
+      "The centrepiece is a suspended shoji-inspired light feature over the service counter. We built the dark timber frame and supporting structure that hold its translucent panels, which glow softly and give the room its focal point. Beneath it, a ribbed counter in glazed tile with a timber top holds the gelato display.",
       "Built-in timber bench seating runs along the shopfront glazing inside and out, lining the covered walkway at the front of the café.",
     ],
     images: [
@@ -63,8 +63,8 @@ export const projects: Project[] = [
     summary:
       "A café fit-out on Craig Road, built around warm timber panelling, terracotta hex tiling, and a covered al fresco courtyard.",
     description: [
-      "This fit-out delivered a full café build-out spanning indoor and al fresco seating, unified by warm oak panelling, terracotta hex tile flooring, and woven-fabric pendant lighting throughout.",
-      "A covered outdoor courtyard extends the dining room onto Craig Road, while a terracotta-tiled host stand and timber-clad washroom carry the same material palette through the rest of the space.",
+      "This fit-out delivered a full café fit-out spanning indoor and al fresco seating, unified by warm oak panelling, terracotta hex tile flooring, and woven fabric pendant lights throughout.",
+      "A covered outdoor courtyard extends the dining room onto Craig Road, while a host stand in terracotta tile and a washroom clad in timber carry the same material palette through the rest of the space.",
     ],
     images: [
       "/images/portfolio/september-coffee/1.jpg",
@@ -88,9 +88,9 @@ export const projects: Project[] = [
     location: "Suntec City",
     year: "2026",
     summary:
-      "A corporate office fit-out at Suntec City, delivered end-to-end from design through handover.",
+      "A corporate office fit-out at Suntec City, delivered from design through to handover.",
     description: [
-      "This project covered a full office floor fit-out, including partitioning, joinery and M&E coordination, completed to the client's brand and workplace-standard specification.",
+      "This project covered a full office floor fit-out, including partitioning, joinery and M&E coordination, completed to the client's brand and workplace specifications.",
       "As with a number of our corporate clients, photography from this project isn't available for publication; details are available on request.",
     ],
     images: [],
@@ -103,9 +103,9 @@ export const projects: Project[] = [
     location: "CSP",
     year: "2026",
     summary:
-      "A KFC fit-out with a night-lit storefront and a self-order kiosk zone under an exposed services ceiling.",
+      "A KFC fit-out with an illuminated storefront and a self-order kiosk zone under an exposed services ceiling.",
     description: [
-      "The night-lit storefront sign and glazed frontage were built for visibility from the walkway, opening onto a self-order kiosk zone sized for fast throughput.",
+      "The illuminated storefront sign and glazed frontage were built for visibility from the walkway, opening onto a self-order kiosk zone sized for fast throughput.",
       "Inside, a self-order kiosk bank and the “Meant to be Shared” feature wall sit under an exposed services ceiling, finished in the same branded language as our other KFC projects.",
     ],
     images: [
@@ -121,10 +121,10 @@ export const projects: Project[] = [
     location: "Toa Payoh",
     year: "2026",
     summary:
-      "A corporate office fit-out in Toa Payoh, with a wood-slat feature corridor and a built-in planter divider.",
+      "A corporate office fit-out in Toa Payoh, with a timber slat feature corridor and a built-in planter divider.",
     description: [
-      "A wood-slat “skyline” feature wall runs the length of the main corridor, turning a functional walkway into the floor's visual centrepiece.",
-      "A built-in credenza topped with a living-wall planter divides the open office area, carrying the same warm-timber material language through the workspace.",
+      "A timber slat “skyline” feature wall runs the length of the main corridor, turning a functional walkway into the floor's visual centrepiece.",
+      "A built-in credenza topped with a green wall planter divides the open office area, carrying the same warm timber finishes through the workspace.",
     ],
     images: [
       "/images/portfolio/office-toa-payoh/1.jpg",
@@ -141,9 +141,9 @@ export const projects: Project[] = [
     location: "Potong Pasir",
     year: "2026",
     summary:
-      "A full landed-property renovation with a double-height living room, home theatre lounge, and private lift.",
+      "A full landed home renovation with a double height living room, home theatre lounge, and private lift.",
     description: [
-      "This landed home renovation spans a double-height living room with floor-to-ceiling windows and a fluted stone feature wall, a dedicated home theatre lounge, and a marble-clad foyer with a bronze-framed private lift.",
+      "This landed home renovation spans a double height living room with full height windows and a fluted stone feature wall, a dedicated home theatre lounge, and a marble foyer with a private lift framed in bronze.",
       "Custom carpentry runs throughout, from a full built-in wardrobe wall along the corridor to a bedroom wardrobe with inlaid bronze detailing, all kept to a consistent standard across every room.",
     ],
     images: [
@@ -166,7 +166,7 @@ export const projects: Project[] = [
       "A KFC dining fit-out at Downtown East, built around an exposed services ceiling, a neon feature wall, and booth seating.",
     description: [
       "The dining room was designed to sit under an exposed services ceiling, with red and timber battens run across it to turn the plant above into part of the look rather than something to hide.",
-      "A neon KFC wall with backlit rooster artwork anchors one side, a “Meant to be Shared” feature wall and red banquette the other, with a free-standing order-kiosk island keeping the queue clear of the seating.",
+      "A neon KFC wall with backlit rooster artwork anchors one side, a “Meant to be Shared” feature wall and red banquette the other, with a freestanding island of order kiosks keeping the queue clear of the seating.",
     ],
     images: [
       "/images/portfolio/kfc-downtown-east/1.jpg",
@@ -183,10 +183,10 @@ export const projects: Project[] = [
     location: "Downtown East",
     year: "2026",
     summary:
-      "A Pizza Hut dining fit-out at Downtown East, with booth seating, statement pendant lighting, and a pizza-mural feature wall.",
+      "A Pizza Hut dining fit-out at Downtown East, with booth seating, statement pendant lighting, and a pizza mural feature wall.",
     description: [
-      "The dining room pairs booth seating with red ball-pendant lamps under an angled ceiling, with a full-height pizza-mural wall anchoring one side of the room.",
-      "A quieter bench nook continues the same mural and checkerboard floor, giving the space a smaller-group seating option alongside the main dining area.",
+      "The dining room pairs booth seating with red globe pendant lamps under an angled ceiling, while a floor to ceiling pizza mural fills one side of the room.",
+      "A quieter bench nook continues the same mural and checkerboard floor, giving smaller groups a seating option alongside the main dining area.",
     ],
     images: [
       "/images/portfolio/pizza-hut-downtown-east/1.jpg",
@@ -221,7 +221,7 @@ export const projects: Project[] = [
     summary:
       "A Pizza Hut dining fit-out in Tiong Bahru, with red booth seating and bold slogan feature walls.",
     description: [
-      "The dining room pairs red banquette booths with marble-top tables under a black-and-red exposed ceiling, giving the space a bright, high-energy feel.",
+      "The dining room pairs red banquette booths with marble tables under an exposed ceiling in black and red, giving the space a bright, lively feel.",
       "A run of bold slogan feature walls (“Layers of Joy”, “Sliced for Sharing”, “Stacked with Joy”) turns the main wall into the room's centrepiece, finished to brand standard throughout.",
     ],
     images: [
@@ -240,10 +240,10 @@ export const projects: Project[] = [
     location: "Bidadari",
     year: "2026",
     summary:
-      "A dark-toned HDB renovation in Bidadari, with a matte-black kitchen, a fluted timber feature wall, and two bathrooms in contrasting stone and walnut.",
+      "A dark HDB renovation in Bidadari, with a matte black kitchen, a fluted timber feature wall, and two bathrooms in contrasting stone and walnut.",
     description: [
-      "This renovation reworked the flat into an open-plan living, dining, and kitchen space wrapped in a restrained dark palette: a wood-panelled TV feature wall, cove lighting, and a matte-black kitchen with a stone-look peninsula that doubles as a breakfast bar.",
-      "Custom carpentry carries the palette through, from a fluted timber wall with a backlit display niche to two bathrooms finished in deliberately different materials: travertine-toned tile with a stone vessel sink and backlit mirror in one, walnut-clad walls and a black rainfall shower in the other.",
+      "This renovation reworked the flat into an open-plan living, dining, and kitchen space wrapped in a restrained dark palette: a timber panelled TV feature wall, cove lighting, and a matte black kitchen with a stone effect peninsula that doubles as a breakfast bar.",
+      "Custom carpentry carries the palette through, from a fluted timber wall with a backlit display niche to two bathrooms finished in deliberately different materials: travertine tone tiles with a stone vessel sink and backlit mirror in one, walnut walls and a black rainfall shower in the other.",
     ],
     images: [
       "/images/portfolio/residential-bidadari/1.jpg",
@@ -263,7 +263,7 @@ export const projects: Project[] = [
     location: "Compass Vale",
     year: "2026",
     summary:
-      "A KFC quick-service fit-out at Compass Vale, centred on a self-order kiosk corridor for fast, queue-free ordering.",
+      "A KFC quick-service fit-out at Compass Vale, centred on a self-order kiosk corridor so customers can order without queueing.",
     description: [
       "This fit-out delivered a full quick-service KFC unit, with a self-order kiosk corridor as the centrepiece of the customer flow.",
       "Branded wall graphics and a promotional display screen line the corridor, finished in the same materials palette as our other KFC projects.",
@@ -278,9 +278,9 @@ export const projects: Project[] = [
     location: "Marina Bay Financial Centre",
     year: "2026",
     summary:
-      "A high-end corporate office fit-out at MBFC, spanning reception, breakout lounge, and boardroom.",
+      "A premium corporate office fit-out at MBFC, spanning reception, breakout lounge, and boardroom.",
     description: [
-      "This fit-out delivered a full corporate office floor, covering reception, breakout lounge and boardroom, finished with warm timber panelling and a skyline-facing banquette lounge.",
+      "This fit-out delivered a full corporate office floor, covering reception, breakout lounge and boardroom, finished with warm timber panelling and a banquette lounge facing the skyline.",
       "The boardroom was built to host large meetings comfortably, with a materials palette that carries through consistently from the reception area.",
     ],
     images: [
@@ -301,7 +301,7 @@ export const projects: Project[] = [
       "A full KFC storefront and dining fit-out at Paya Lebar Quarter, from the entrance through to branded booth seating.",
     description: [
       "This fit-out covered the whole outlet, from storefront and order counter to the dining room, built to brand standard while holding up to daily quick-service volume.",
-      "Red-and-black booth seating, a wood-panelled feature wall, and a backlit “11 Herbs & Spices” wall anchor the dining area, finished to a standard that photographs as well as it performs.",
+      "Red and black booth seating, a timber panelled feature wall, and a backlit “11 Herbs & Spices” wall anchor the dining area, finished to a standard that photographs as well as it performs.",
     ],
     images: [
       "/images/portfolio/kfc-plq/1.jpg",

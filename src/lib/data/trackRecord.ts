@@ -18,7 +18,7 @@ export type TrackRecordCategory = {
 export const trackRecord: TrackRecordCategory[] = [
   {
     title: "Corporate Offices",
-    description: "Office fit-outs for multinationals, financial firms, and public-sector clients.",
+    description: "Office fit-outs for multinationals, financial firms, and government clients.",
     items: [
       { name: "Global shipping line, MBFC Tower 3" },
       { name: "Shipping & logistics group, MBFC Tower 2" },
@@ -27,13 +27,13 @@ export const trackRecord: TrackRecordCategory[] = [
       { name: "Corporate office, One Raffles Quay" },
       { name: "Logistics company, Changi Business Park" },
       { name: "Media group, Toa Payoh North", slug: "office-toa-payoh" },
-      { name: "Public-sector agency office" },
+      { name: "Government agency office" },
       { name: "Telecommunications company, Thomson Road" },
       { name: "Networking technology company" },
       { name: "Law firm, International Plaza" },
       { name: "Bank, OUE Bayfront" },
       { name: "Corporate office, IOI Central Boulevard Towers" },
-      { name: "Self-storage operator, Commonwealth Drive" },
+      { name: "Storage operator, Commonwealth Drive" },
       { name: "Investment firm, Orchard" },
       { name: "Corporate office, Jalan Sultan" },
       { name: "Venture firm, Penang Road" },
@@ -43,7 +43,7 @@ export const trackRecord: TrackRecordCategory[] = [
   },
   {
     title: "Restaurants & Cafés",
-    description: "Single-site F&B fit-outs, from coffee bars to steakhouses.",
+    description: "One-off F&B fit-outs, from coffee bars to steakhouses.",
     items: [
       { name: "Muted", slug: "muted-joo-chiat" },
       { name: "September Coffee", slug: "september-coffee" },

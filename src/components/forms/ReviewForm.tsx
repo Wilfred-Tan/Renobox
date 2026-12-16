@@ -97,7 +97,7 @@ export function ReviewForm() {
   return (
     <form onSubmit={handleSubmit} className="grid grid-cols-1 gap-6 sm:grid-cols-2">
       <p className="text-sm text-muted sm:col-span-2">
-        Submissions are reviewed by our team before publishing. We don&apos;t auto-post anything.
+        Submissions are reviewed by our team before publishing. Nothing is posted automatically.
       </p>
       <Field label="Full Name" htmlFor="name">
         <input id="name" name="name" type="text" required autoComplete="name" className={inputClass} />

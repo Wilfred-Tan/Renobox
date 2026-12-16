@@ -67,7 +67,7 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Contact"
         title="Let's talk about your project."
-        description="Reach out on WhatsApp for the fastest response, or send an enquiry with your project details. We're happy to evaluate any project, and every consultation is complimentary and obligation-free."
+        description="Reach out on WhatsApp for the fastest response, or send an enquiry with your project details. We're happy to evaluate any project, and every consultation is free, with no obligation."
         imageSrc="/images/portfolio/kfc-amk/1.jpg"
       />
 
