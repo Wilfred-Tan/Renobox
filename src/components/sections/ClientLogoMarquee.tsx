@@ -8,15 +8,22 @@ import { cn } from "@/lib/utils";
 
 // Seconds for one full loop of a row (same pace as the old CSS marquee).
 const LOOP_SECONDS = 40;
-// After a touch swipe, wait this long before the row starts drifting again.
-const TOUCH_RESUME_MS = 2500;
+// How long after the visitor's last scroll movement (finger, momentum glide,
+// wheel) the row waits before it starts drifting again.
+const RESUME_AFTER_MS = 1500;
+// Copies of the list per row. The drift keeps the position in the middle
+// copy; the copies either side give a fast swipe room to glide.
+const COPIES = 5;
+const HOME = Math.floor(COPIES / 2);
 
 // Two rows of client logos drifting in opposite directions. Each row is a
 // real horizontal scroller, so visitors can take over: hovering pauses it,
 // and they can drag with the mouse, swipe on a trackpad or touch screen, or
-// shift + scroll the wheel. The list is rendered three times and the scroll
-// position is kept inside the middle copy, so the loop never runs out.
-// Visitors who prefer reduced motion get the static grid instead.
+// shift + scroll the wheel. While the visitor is scrolling (including the
+// momentum glide after a fast swipe) the code never writes the scroll
+// position, because doing so mid-glide makes mobile browsers stutter and
+// stop. It only re-centres and resumes once the row has been still for a
+// moment. Visitors who prefer reduced motion get the static grid instead.
 export function ClientLogoMarquee() {
   const half = Math.ceil(clients.length / 2);
   const rows = [clients.slice(0, half), clients.slice(half)];
@@ -44,51 +51,64 @@ function MarqueeRow({ row, reverse }: { row: Client[]; reverse: boolean }) {
 
     let period = 0; // width of one copy of the list, gap included
     let pos = 0; // float scroll position; scrollLeft may round
+    let lastWritten = -1; // scrollLeft we last set, to tell our scrolls apart
     let hovering = false;
     let dragging = false;
-    let touchUntil = 0;
+    let touching = false;
+    let userUntil = 0;
     let dragStartX = 0;
     let dragStartPos = 0;
     let last = 0;
     let frame = 0;
+    let wasPaused = false;
 
-    // Keep the position inside the middle copy so there is always room to
-    // move either way.
+    // Bring any position back into the home copy (a jump of whole copies,
+    // which looks identical).
     const wrap = (p: number) => {
       if (period <= 0) return p;
-      while (p < period) p += period;
-      while (p >= period * 2) p -= period;
+      const lo = period * HOME;
+      const hi = period * (HOME + 1);
+      while (p < lo) p += period;
+      while (p >= hi) p -= period;
       return p;
+    };
+
+    const write = (p: number) => {
+      el.scrollLeft = p;
+      lastWritten = el.scrollLeft;
     };
 
     const measure = () => {
       const items = el.querySelectorAll<HTMLElement>("[data-copy-start]");
       if (items.length < 2) return;
-      const offsetInPeriod = period > 0 ? pos - period : 0;
+      const offsetInPeriod = period > 0 ? pos - period * HOME : 0;
       period = items[1].offsetLeft - items[0].offsetLeft;
-      pos = wrap(period + offsetInPeriod);
-      el.scrollLeft = pos;
+      pos = wrap(period * HOME + offsetInPeriod);
+      write(pos);
     };
 
-    const paused = () => hovering || dragging || performance.now() < touchUntil;
+    const paused = () =>
+      hovering || dragging || touching || performance.now() < userUntil;
 
     const tick = (now: number) => {
       const dt = last ? Math.min(now - last, 100) / 1000 : 0;
       last = now;
-      if (!paused() && period > 0) {
+      const isPaused = paused();
+      if (!isPaused && period > 0) {
+        // Coming out of a pause: pick up from wherever the visitor left it.
+        if (wasPaused) pos = el.scrollLeft;
         pos = wrap(pos + (reverse ? -1 : 1) * (period / LOOP_SECONDS) * dt);
-        el.scrollLeft = pos;
+        write(pos);
       }
+      wasPaused = isPaused;
       frame = requestAnimationFrame(tick);
     };
 
-    // A scroll the visitor made (wheel, trackpad, touch): follow it, and
-    // jump back into the middle copy if they went past either end.
+    // Any scroll we didn't cause is the visitor (finger, momentum, wheel):
+    // hold off until it has been still for a moment. Never write here.
     const onScroll = () => {
-      if (!paused()) return;
-      const next = wrap(el.scrollLeft);
-      pos = next;
-      if (Math.abs(next - el.scrollLeft) > 1) el.scrollLeft = next;
+      if (Math.abs(el.scrollLeft - lastWritten) <= 1) return;
+      userUntil = performance.now() + RESUME_AFTER_MS;
     };
 
     const onPointerEnter = (e: PointerEvent) => {
@@ -113,7 +133,7 @@ function MarqueeRow({ row, reverse }: { row: Client[]; reverse: boolean }) {
       pos = wrap(target);
       // Re-anchor the drag if the position wrapped, so it doesn't jump.
       dragStartPos += pos - target;
-      el.scrollLeft = pos;
+      write(pos);
     };
     const endDrag = (e: PointerEvent) => {
       if (!dragging) return;
@@ -122,8 +142,12 @@ function MarqueeRow({ row, reverse }: { row: Client[]; reverse: boolean }) {
       delete el.dataset.dragging;
     };
 
-    const onTouch = () => {
-      touchUntil = performance.now() + TOUCH_RESUME_MS;
+    const onTouchStart = () => {
+      touching = true;
+    };
+    const onTouchEnd = () => {
+      touching = false;
+      userUntil = performance.now() + RESUME_AFTER_MS;
     };
 
     measure();
@@ -138,9 +162,9 @@ function MarqueeRow({ row, reverse }: { row: Client[]; reverse: boolean }) {
     el.addEventListener("pointermove", onPointerMove);
     el.addEventListener("pointerup", endDrag);
     el.addEventListener("pointercancel", endDrag);
-    el.addEventListener("touchstart", onTouch, { passive: true });
-    el.addEventListener("touchmove", onTouch, { passive: true });
-    el.addEventListener("touchend", onTouch, { passive: true });
+    el.addEventListener("touchstart", onTouchStart, { passive: true });
+    el.addEventListener("touchend", onTouchEnd, { passive: true });
+    el.addEventListener("touchcancel", onTouchEnd, { passive: true });
 
     return () => {
       cancelAnimationFrame(frame);
@@ -152,9 +176,9 @@ function MarqueeRow({ row, reverse }: { row: Client[]; reverse: boolean }) {
       el.removeEventListener("pointermove", onPointerMove);
       el.removeEventListener("pointerup", endDrag);
       el.removeEventListener("pointercancel", endDrag);
-      el.removeEventListener("touchstart", onTouch);
-      el.removeEventListener("touchmove", onTouch);
-      el.removeEventListener("touchend", onTouch);
+      el.removeEventListener("touchstart", onTouchStart);
+      el.removeEventListener("touchend", onTouchEnd);
+      el.removeEventListener("touchcancel", onTouchEnd);
     };
   }, [reverse]);
 
@@ -164,28 +188,31 @@ function MarqueeRow({ row, reverse }: { row: Client[]; reverse: boolean }) {
       className="no-scrollbar relative cursor-grab select-none overflow-x-auto overscroll-x-contain data-[dragging=true]:cursor-grabbing [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]"
     >
       <div className="flex w-max gap-4">
-        {[0, 1, 2].flatMap((copy) =>
+        {Array.from({ length: COPIES }, (_, copy) =>
           row.map((client, i) => (
             <div
               key={`${client.name}-${copy}`}
               data-copy-start={i === 0 ? "" : undefined}
-              // Only the middle copy is read out; the others are visual repeats.
-              aria-hidden={copy !== 1 || undefined}
+              // Only the home copy is read out; the others are visual repeats.
+              aria-hidden={copy !== HOME || undefined}
               // Logos have a flat white background baked in; multiply
               // blends it into this opaque tile (see ClientLogoGrid).
               className="relative h-20 w-36 shrink-0 border border-ink/10 bg-paper md:h-24 md:w-48"
             >
               <Image
                 src={client.logo}
-                alt={copy !== 1 ? "" : client.name}
+                alt={copy !== HOME ? "" : client.name}
                 fill
                 draggable={false}
+                // Eager: lazy loading lags behind a fast swipe and leaves
+                // blank tiles. Every copy shares the same few small files.
+                loading="eager"
                 sizes="192px"
                 className={cn("pointer-events-none mix-blend-multiply object-contain p-3", client.logoClassName)}
               />
             </div>
           )),
-        )}
+        ).flat()}
       </div>
     </div>
   );
